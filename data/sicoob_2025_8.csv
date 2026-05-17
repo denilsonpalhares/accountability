@@ -1,6 +1,6 @@
-id,date,description,value,type,details,counter_account
+id,date,description,value,type,details,counter_account,centro_custo
 31ca5912fe8f1,01/08/2025,DÉB.SAQUE INTERCRED,2000.00,C,DOC.: 4034,caixa_geral
-9a6ef154d6ea3,04/08/2025,DÉB.PGTO.BOLETO INT,49.99,C,DOC.: 5007572,sicoob_cartao
+9a6ef154d6ea3,04/08/2025,DÉB.PGTO.BOLETO INT,49.99,C,DOC.: 5007572,sicoob_cartao,2025_07
 90c748b1aee21,06/08/2025,DÉB.CNV.EN.ELET.GAS,150.19,C,DOC.: CEMIG DIST,energia
 6979fc4aec401,06/08/2025,TRANSF.RECEB-PIX SI,1000.00,D,REM.: VINICIUS PEREIRA PALHARES | Transferência Pix | VINICIUS PEREIRA PALHARES | ***.168.016-** | troca dinh | DOC.: 5022823,vinicius_transferencia
 33f95205e7108,08/08/2025,DÉB.CONV.PREFEITURA,139.30,C,DOC.: 4978385,impostos

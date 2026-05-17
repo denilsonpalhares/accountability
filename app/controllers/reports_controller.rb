@@ -11,8 +11,19 @@ class ReportsController < ApplicationController
     @account = Account.find(params[:id])
     @year = params[:year]&.to_i
     @month = params[:month]&.to_i
+    @cost_center_id = params[:cost_center_id]
+
+    # Find available cost centers for this account
+    @available_cost_centers = CostCenter.joins(entry_line_cost_centers: :entry_line)
+                                        .where(entry_lines: { account_id: @account.id })
+                                        .distinct
+                                        .order(:name)
 
     @lines = @account.entry_lines.joins(:journal_entry)
+    
+    if @cost_center_id.present?
+      @lines = @lines.joins(:cost_centers).where(cost_centers: { cost_center_id: @cost_center_id })
+    end
     
     if @year && @month
       start_date = Date.new(@year, @month, 1)
@@ -20,6 +31,10 @@ class ReportsController < ApplicationController
       
       # Calculate opening balance for the filtered period
       opening_lines = @account.entry_lines.joins(:journal_entry).where("journal_entries.date < ?", start_date)
+      if @cost_center_id.present?
+        opening_lines = opening_lines.joins(:cost_centers).where(cost_centers: { cost_center_id: @cost_center_id })
+      end
+
       opening_debits = opening_lines.where(nature: "DEBIT").sum(:value)
       opening_credits = opening_lines.where(nature: "CREDIT").sum(:value)
       

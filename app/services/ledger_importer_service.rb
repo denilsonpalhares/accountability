@@ -26,11 +26,16 @@ class LedgerImporterService
         end
 
         begin
+          description_text = transaction['description'] + (transaction['details'] ? " - #{transaction['details']}" : "")
+          if transaction['cost_center'] && !transaction['cost_center'].empty?
+            description_text += " [CC: #{transaction['cost_center']}]"
+          end
+
           journal = JournalEntry.create!(
             entity: @entity,
             date: transaction['date'],
             reference: transaction['id'],
-            description: transaction['description'] + (transaction['details'] ? " - #{transaction['details']}" : ""),
+            description: description_text,
             status: "POSTED"
           )
 
@@ -60,7 +65,8 @@ class LedgerImporterService
             end
             EntryLineCostCenter.create!(
               entry_line: entry_line2,
-              cost_center: cc
+              cost_center: cc,
+              value: transaction['value']
             )
           end
 

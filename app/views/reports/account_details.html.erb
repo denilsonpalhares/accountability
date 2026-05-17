@@ -8,7 +8,7 @@
 
 <div class="container mt-4 premium-report">
   <div class="mb-3 d-flex justify-content-between align-items-center">
-    <div class="d-flex align-items-center">
+    <div class="d-flex align-items-center flex-wrap">
       <% if @year && @month %>
         <%= link_to "← Voltar para Análise Mensal", monthly_analysis_reports_path(year: @year, month: @month), class: "btn btn-outline-secondary btn-sm me-2", style: "margin-right: 10px;" %>
       <% else %>
@@ -21,22 +21,47 @@
             prev_date = Date.new(@year, @month, 1) - 1.month 
             next_date = Date.new(@year, @month, 1) + 1.month
           %>
-          <%= link_to "« Mês Anterior", account_details_report_path(@account, year: prev_date.year, month: prev_date.month), class: "btn btn-outline-primary" %>
+          <%= link_to "« Mês Anterior", account_details_report_path(@account, year: prev_date.year, month: prev_date.month, cost_center_id: @cost_center_id), class: "btn btn-outline-primary" %>
           <span class="btn btn-primary disabled"><%= "#{@month}/#{@year}" %></span>
-          <%= link_to "Próximo Mês »", account_details_report_path(@account, year: next_date.year, month: next_date.month), class: "btn btn-outline-primary" %>
-          <%= link_to "Ver Tudo (Sem Filtro)", account_details_report_path(@account), class: "btn btn-outline-secondary" %>
+          <%= link_to "Próximo Mês »", account_details_report_path(@account, year: next_date.year, month: next_date.month, cost_center_id: @cost_center_id), class: "btn btn-outline-primary" %>
+          <%= link_to "Ver Tudo (Sem Filtro de Data)", account_details_report_path(@account, cost_center_id: @cost_center_id), class: "btn btn-outline-secondary" %>
         <% else %>
-          <span class="btn btn-secondary disabled">Exibindo Histórico Completo</span>
+          <span class="btn btn-secondary disabled">Exibindo Histórico Completo de Datas</span>
         <% end %>
       </div>
+
+      <% if @available_cost_centers.any? %>
+        <div class="dropdown ml-2" style="margin-left: 10px;">
+          <button class="btn btn-sm btn-outline-info dropdown-toggle" type="button" id="costCenterDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+            <%= @cost_center_id.present? ? CostCenter.find(@cost_center_id).name : "Todos os Centros de Custo" %>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="costCenterDropdown">
+            <li><%= link_to "Todos os Centros de Custo", account_details_report_path(@account, year: @year, month: @month), class: "dropdown-item #{'active' if @cost_center_id.blank?}" %></li>
+            <li><hr class="dropdown-divider"></li>
+            <% @available_cost_centers.each do |cc| %>
+              <li>
+                <%= link_to cc.name, account_details_report_path(@account, year: @year, month: @month, cost_center_id: cc.id), class: "dropdown-item #{'active' if @cost_center_id == cc.id.to_s}" %>
+              </li>
+            <% end %>
+          </ul>
+        </div>
+      <% end %>
     </div>
 
-    <% if @year && @month %>
-      <div class="badge badge-info p-2">
-        Filtrado: <%= "#{@month}/#{@year}" %>
-        <%= link_to "×", account_details_report_path(@account), class: "text-white ml-2 text-decoration-none", title: "Remover filtro" %>
-      </div>
-    <% end %>
+    <div>
+      <% if @year && @month %>
+        <div class="badge badge-info p-2 d-inline-block">
+          Data: <%= "#{@month}/#{@year}" %>
+          <%= link_to "×", account_details_report_path(@account, cost_center_id: @cost_center_id), class: "text-white ml-2 text-decoration-none", title: "Remover filtro de data" %>
+        </div>
+      <% end %>
+      <% if @cost_center_id.present? %>
+        <div class="badge badge-primary p-2 d-inline-block ml-1">
+          CC: <%= CostCenter.find(@cost_center_id).name %>
+          <%= link_to "×", account_details_report_path(@account, year: @year, month: @month), class: "text-white ml-2 text-decoration-none", title: "Remover filtro de centro de custo" %>
+        </div>
+      <% end %>
+    </div>
   </div>
 
   <div class="card shadow-lg border-0">
