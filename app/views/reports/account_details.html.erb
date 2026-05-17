@@ -7,8 +7,36 @@
 %>
 
 <div class="container mt-4 premium-report">
-  <div class="mb-3">
-    <%= link_to "← Voltar para o DR", income_statement_reports_path, class: "btn btn-outline-secondary btn-sm" %>
+  <div class="mb-3 d-flex justify-content-between align-items-center">
+    <div class="d-flex align-items-center">
+      <% if @year && @month %>
+        <%= link_to "← Voltar para Análise Mensal", monthly_analysis_reports_path(year: @year, month: @month), class: "btn btn-outline-secondary btn-sm me-2", style: "margin-right: 10px;" %>
+      <% else %>
+        <%= link_to "← Voltar para o DR", income_statement_reports_path, class: "btn btn-outline-secondary btn-sm me-2", style: "margin-right: 10px;" %>
+      <% end %>
+
+      <div class="btn-group btn-group-sm" role="group">
+        <% if @year && @month %>
+          <% 
+            prev_date = Date.new(@year, @month, 1) - 1.month 
+            next_date = Date.new(@year, @month, 1) + 1.month
+          %>
+          <%= link_to "« Mês Anterior", account_details_report_path(@account, year: prev_date.year, month: prev_date.month), class: "btn btn-outline-primary" %>
+          <span class="btn btn-primary disabled"><%= "#{@month}/#{@year}" %></span>
+          <%= link_to "Próximo Mês »", account_details_report_path(@account, year: next_date.year, month: next_date.month), class: "btn btn-outline-primary" %>
+          <%= link_to "Ver Tudo (Sem Filtro)", account_details_report_path(@account), class: "btn btn-outline-secondary" %>
+        <% else %>
+          <span class="btn btn-secondary disabled">Exibindo Histórico Completo</span>
+        <% end %>
+      </div>
+    </div>
+
+    <% if @year && @month %>
+      <div class="badge badge-info p-2">
+        Filtrado: <%= "#{@month}/#{@year}" %>
+        <%= link_to "×", account_details_report_path(@account), class: "text-white ml-2 text-decoration-none", title: "Remover filtro" %>
+      </div>
+    <% end %>
   </div>
 
   <div class="card shadow-lg border-0">
@@ -29,9 +57,19 @@
           </tr>
         </thead>
         <tbody>
+          <% if @year && @month %>
+            <tr class="bg-light">
+              <td class="text-muted"><%= Date.new(@year, @month, 1).strftime('%d/%m/%Y') %></td>
+              <td colspan="3" class="text-muted"><em>SALDO ANTERIOR</em></td>
+              <td class="text-right font-weight-bold <%= @opening_balance >= 0 ? 'text-success' : 'text-danger' %>">
+                <%= number_to_currency(@opening_balance / 100.0, unit: "R$ ", separator: ",", delimiter: ".") %>
+              </td>
+            </tr>
+          <% end %>
+
           <% if @history.empty? %>
             <tr>
-              <td colspan="5" class="text-center py-5 text-muted">Nenhum lançamento encontrado para esta conta.</td>
+              <td colspan="5" class="text-center py-5 text-muted">Nenhum lançamento encontrado para esta conta no período.</td>
             </tr>
           <% else %>
             <% 
@@ -49,7 +87,7 @@
               %>
               <tr class="<%= month_class %>">
                 <td class="font-weight-bold"><%= l entry[:date] %></td>
-                <td><%= entry[:description] %></td>
+                <td><%= link_to entry[:description], journal_entry_path(entry[:journal_entry_id]), class: "text-decoration-none text-dark hover-blue" %></td>
                 <td class="text-center">
                   <span class="badge <%= entry[:nature] == 'DEBIT' ? 'badge-debit' : 'badge-credit' %>">
                     <%= entry[:nature][0] %>
@@ -103,4 +141,6 @@
   
   .table-hover tbody tr.month-green-1:hover { background-color: #dcfce7; }
   .table-hover tbody tr.month-green-2:hover { background-color: #bbf7d0; }
+
+  .hover-blue:hover { color: #007bff !important; text-decoration: underline !important; }
 </style>

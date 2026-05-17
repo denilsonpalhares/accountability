@@ -9,20 +9,43 @@ class ReportsController < ApplicationController
 
   def account_details
     @account = Account.find(params[:id])
-    @lines = @account.entry_lines.joins(:journal_entry).order('journal_entries.date ASC, entry_lines.id ASC')
+    @year = params[:year]&.to_i
+    @month = params[:month]&.to_i
+
+    @lines = @account.entry_lines.joins(:journal_entry)
     
-    @running_balance = 0
+    if @year && @month
+      start_date = Date.new(@year, @month, 1)
+      end_date = start_date.end_of_month
+      
+      # Calculate opening balance for the filtered period
+      opening_lines = @account.entry_lines.joins(:journal_entry).where("journal_entries.date < ?", start_date)
+      opening_debits = opening_lines.where(nature: "DEBIT").sum(:value)
+      opening_credits = opening_lines.where(nature: "CREDIT").sum(:value)
+      
+      @opening_balance = if @account.nature == "DEBIT"
+                          opening_debits - opening_credits
+                        else
+                          opening_credits - opening_debits
+                        end
+      
+      @lines = @lines.where(journal_entries: { date: start_date..end_date })
+    else
+      @opening_balance = 0
+    end
+
+    @lines = @lines.order('journal_entries.date ASC, entry_lines.id ASC')
+    
+    @running_balance = @opening_balance
     @history = @lines.map do |line|
-      # Adjust value based on nature
-      # For Asset/Expense (Debit nature): Debit adds, Credit subtracts
-      # For Liability/Revenue (Credit nature): Credit adds, Debit subtracts
-      change = if %w[ASSET EXPENSE].include?(@account.account_type)
+      change = if @account.nature == "DEBIT"
                  line.nature == "DEBIT" ? line.value : -line.value
                else
                  line.nature == "CREDIT" ? line.value : -line.value
                end
       @running_balance += change
       {
+        journal_entry_id: line.journal_entry_id,
         date: line.journal_entry.date,
         description: line.journal_entry.description,
         nature: line.nature,
@@ -30,5 +53,13 @@ class ReportsController < ApplicationController
         balance: @running_balance
       }
     end
+  end
+  def monthly_analysis
+    @entity = Entity.find_by(name: 'Denilson')
+    @year = params[:year] ? params[:year].to_i : Date.today.year
+    @month = params[:month] ? params[:month].to_i : Date.today.month
+    @filter = params[:filter] || 'moved'
+
+    @report = MonthlyAnalysisService.new(@entity, year: @year, month: @month, filter: @filter).generate
   end
 end

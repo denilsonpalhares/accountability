@@ -14,7 +14,14 @@
     <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center py-3">
       <div>
         <h1 class="h3 mb-0">Relatório Financeiro Unificado</h1>
-        <p class="mb-0 opacity-75"><%= @entity.name %> | Exercício <%= @year %></p>
+        <div class="d-flex align-items-center mt-2">
+          <span class="opacity-75 me-3" style="margin-right: 15px;"><%= @entity.name %> |</span>
+          <div class="btn-group btn-group-sm" role="group">
+            <%= link_to "&laquo; #{@year - 1}".html_safe, income_statement_reports_path(year: @year - 1), class: "btn btn-outline-light" %>
+            <span class="btn btn-light disabled text-dark font-weight-bold" style="opacity: 1;">Exercício <%= @year %></span>
+            <%= link_to "#{@year + 1} &raquo;".html_safe, income_statement_reports_path(year: @year + 1), class: "btn btn-outline-light" %>
+          </div>
+        </div>
       </div>
       <div class="brand-badges">
         <span class="badge badge-sicoob">SICOOB</span>

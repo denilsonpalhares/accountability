@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_04_22_170856) do
+ActiveRecord::Schema[8.1].define(version: 2026_05_13_190757) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
   enable_extension "pgcrypto"
@@ -57,6 +57,17 @@ ActiveRecord::Schema[8.1].define(version: 2026_04_22_170856) do
     t.index ["entity_id", "code"], name: "index_accounts_on_entity_id_and_code", unique: true
     t.index ["entity_id"], name: "index_accounts_on_entity_id"
     t.index ["parent_id"], name: "index_accounts_on_parent_id"
+  end
+
+  create_table "balance_verifications", id: :uuid, default: -> { "gen_random_uuid()" }, force: :cascade do |t|
+    t.uuid "account_id", null: false
+    t.integer "balance", null: false
+    t.datetime "created_at", null: false
+    t.integer "month", null: false
+    t.datetime "updated_at", null: false
+    t.integer "year", null: false
+    t.index ["account_id", "year", "month"], name: "index_balance_verifications_on_account_id_and_year_and_month", unique: true
+    t.index ["account_id"], name: "index_balance_verifications_on_account_id"
   end
 
   create_table "cost_centers", id: :uuid, default: -> { "gen_random_uuid()" }, force: :cascade do |t|
@@ -150,6 +161,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_04_22_170856) do
   add_foreign_key "account_quantity_settings", "accounts"
   add_foreign_key "accounts", "accounts", column: "parent_id"
   add_foreign_key "accounts", "entities"
+  add_foreign_key "balance_verifications", "accounts"
   add_foreign_key "cost_centers", "cost_centers", column: "parent_id"
   add_foreign_key "cost_centers", "entities"
   add_foreign_key "entry_line_cost_centers", "cost_centers"

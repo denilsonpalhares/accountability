@@ -1,0 +1,101 @@
+<div class="container mt-4 premium-report">
+  <div class="mb-3">
+    <a href="javascript:history.back()" class="btn btn-outline-secondary btn-sm">← Voltar</a>
+  </div>
+
+  <div class="card shadow-lg border-0">
+    <div class="card-header bg-dark text-white py-3">
+      <div class="d-flex justify-content-between align-items-center">
+        <div>
+          <h1 class="h4 mb-0">Lançamento Contábil</h1>
+          <p class="mb-0 opacity-75">ID: <%= @journal_entry.id %> | Data: <%= l @journal_entry.date %> | Status: <%= @journal_entry.status %></p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="card-body">
+      <div class="mb-4">
+        <h5 class="text-muted small text-uppercase font-weight-bold mb-2">Descrição</h5>
+        <p class="lead"><%= @journal_entry.description %></p>
+      </div>
+
+      <h5 class="text-muted small text-uppercase font-weight-bold mb-3">Partidas Dobradas</h5>
+      <div class="table-responsive">
+        <table class="table table-hover">
+          <thead class="thead-light">
+            <tr>
+              <th>Conta</th>
+              <th class="text-center">Natureza</th>
+              <th class="text-right">Débito (R$)</th>
+              <th class="text-right">Crédito (R$)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <% total_debit = 0 %>
+            <% total_credit = 0 %>
+            <% @lines.each do |line| %>
+              <tr>
+                <td>
+                  <span class="text-muted small"><%= line.account.code %></span><br>
+                  <strong><%= line.account.name %></strong>
+                </td>
+                <td class="text-center">
+                  <span class="badge <%= line.nature == 'DEBIT' ? 'badge-debit' : 'badge-credit' %>">
+                    <%= line.nature == 'DEBIT' ? 'D' : 'C' %>
+                  </span>
+                </td>
+                <td class="text-right text-success">
+                  <% if line.nature == 'DEBIT' %>
+                    <%= number_to_currency(line.value / 100.0, unit: "", separator: ",", delimiter: ".") %>
+                    <% total_debit += line.value %>
+                  <% end %>
+                </td>
+                <td class="text-right text-danger">
+                  <% if line.nature == 'CREDIT' %>
+                    <%= number_to_currency(line.value / 100.0, unit: "", separator: ",", delimiter: ".") %>
+                    <% total_credit += line.value %>
+                  <% end %>
+                </td>
+              </tr>
+            <% end %>
+          </tbody>
+          <tfoot class="bg-light">
+            <tr class="font-weight-bold">
+              <td colspan="2" class="text-right">TOTAIS</td>
+              <td class="text-right text-success">
+                <%= number_to_currency(total_debit / 100.0, unit: "R$ ", separator: ",", delimiter: ".") %>
+              </td>
+              <td class="text-right text-danger">
+                <%= number_to_currency(total_credit / 100.0, unit: "R$ ", separator: ",", delimiter: ".") %>
+              </td>
+            </tr>
+            <% if total_debit != total_credit %>
+              <tr class="bg-warning">
+                <td colspan="4" class="text-center text-dark small py-1">
+                  ⚠️ ATENÇÃO: Lançamento desbalanceado! Diferença: <%= number_to_currency((total_debit - total_credit).abs / 100.0, unit: "R$ ") %>
+                </td>
+              </tr>
+            <% end %>
+          </tfoot>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+  .premium-report {
+    font-family: 'Inter', sans-serif;
+  }
+
+  .badge-debit { background-color: #e7f5ff; color: #1864ab; padding: 5px 10px; }
+  .badge-credit { background-color: #fff4e6; color: #d9480f; padding: 5px 10px; }
+
+  .table td, .table th { padding: 15px; border-color: #f1f3f5; }
+  .thead-light th { background-color: #f8f9fa; color: #495057; border-bottom: 2px solid #dee2e6; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; }
+  
+  .text-success { color: #2b8a3e !important; }
+  .text-danger { color: #c92a2a !important; }
+</style>

@@ -1,0 +1,141 @@
+<%
+  month_names = %w[Janeiro Fevereiro Março Abril Maio Junho Julho Agosto Setembro Outubro Novembro Dezembro]
+%>
+
+<div class="container-fluid premium-report mt-4">
+  <div class="card shadow-lg border-0">
+    <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center py-3">
+      <div>
+        <h1 class="h3 mb-0">Análise Mensal Detalhada</h1>
+        <div class="d-flex align-items-center mt-2">
+          <span class="opacity-75 me-3" style="margin-right: 15px;"><%= @entity.name %> |</span>
+          <div class="btn-group btn-group-sm me-3" role="group" style="margin-right: 15px;">
+            <% prev_date = Date.new(@year, @month, 1) - 1.month %>
+            <% next_date = Date.new(@year, @month, 1) + 1.month %>
+            
+            <%= link_to "&laquo; #{month_names[prev_date.month - 1]}".html_safe, monthly_analysis_reports_path(year: prev_date.year, month: prev_date.month, filter: @filter), class: "btn btn-outline-light" %>
+            <span class="btn btn-light disabled text-dark font-weight-bold" style="opacity: 1;">
+              <%= month_names[@month - 1] %> <%= @year %>
+            </span>
+            <%= link_to "#{month_names[next_date.month - 1]} &raquo;".html_safe, monthly_analysis_reports_path(year: next_date.year, month: next_date.month, filter: @filter), class: "btn btn-outline-light" %>
+          </div>
+
+          <div class="btn-group btn-group-sm" role="group">
+            <%= link_to "Somente Movimentadas", monthly_analysis_reports_path(year: @year, month: @month, filter: 'moved'), class: "btn #{@filter == 'moved' ? 'btn-primary' : 'btn-outline-light'}" %>
+            <%= link_to "Com Saldo", monthly_analysis_reports_path(year: @year, month: @month, filter: 'balance'), class: "btn #{@filter == 'balance' ? 'btn-primary' : 'btn-outline-light'}" %>
+            <%= link_to "Todas as Contas", monthly_analysis_reports_path(year: @year, month: @month, filter: 'all'), class: "btn #{@filter == 'all' ? 'btn-primary' : 'btn-outline-light'}" %>
+          </div>
+        </div>
+      </div>
+      <div class="brand-badges">
+        <span class="badge badge-sicoob">SICOOB</span>
+        <span class="badge badge-nubank">NUBANK</span>
+      </div>
+    </div>
+    
+    <div class="card-body p-0">
+      <div class="table-responsive">
+        <table class="table table-sm table-hover mb-0">
+          <thead class="month-header-row text-white">
+            <tr>
+              <th class="sticky-col">Conta</th>
+              <th class="text-right">Saldo Anterior</th>
+              <th class="text-right">Débitos</th>
+              <th class="text-right">Créditos</th>
+              <th class="text-right">Saldo Atual</th>
+            </tr>
+          </thead>
+          <tbody>
+            <% @report[:accounts].each do |account| %>
+              <%= render 'monthly_analysis_row', account: account, level: 0 %>
+            <% end %>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+  .premium-report {
+    font-family: 'Inter', sans-serif;
+    color: #1a1a1a;
+  }
+
+  .month-header-row {
+    background-color: #343a40;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .table td, .table th {
+    vertical-align: middle;
+    border-color: #f1f3f5;
+    padding: 12px 8px;
+  }
+
+  .synthetic-row {
+    font-weight: 600;
+    background-color: #f8f9fa;
+  }
+
+  .analytic-row {
+    font-size: 0.9rem;
+  }
+
+  .account-code {
+    color: #adb5bd;
+    font-size: 0.8rem;
+    margin-right: 5px;
+  }
+
+  .row-sicoob {
+    border-left: 5px solid #003641;
+    background-color: rgba(0, 54, 65, 0.03) !important;
+  }
+  .row-sicoob:hover { background-color: rgba(0, 54, 65, 0.08) !important; }
+  
+  .row-nubank {
+    border-left: 5px solid #820AD1;
+    background-color: rgba(130, 10, 209, 0.03) !important;
+  }
+  .row-nubank:hover { background-color: rgba(130, 10, 209, 0.08) !important; }
+
+  .badge-sicoob { background-color: #003641; color: #C5D400; padding: 5px 10px; }
+  .badge-nubank { background-color: #820AD1; color: white; padding: 5px 10px; }
+
+  .text-success { color: #2b8a3e !important; }
+  .text-danger { color: #c92a2a !important; }
+  .text-muted-custom { color: #dee2e6; }
+
+  .sticky-col {
+    position: sticky;
+    left: 0;
+    background-color: inherit;
+    z-index: 10;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.05);
+  }
+
+  .account-link {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px dashed transparent;
+    transition: all 0.2s;
+  }
+
+  .account-link:hover {
+    color: #007bff;
+    border-bottom-color: #007bff;
+    text-decoration: none;
+  }
+
+  .table-responsive {
+    max-height: 80vh;
+  }
+  
+  .pos-val { color: #2b8a3e; }
+  .neg-val { color: #c92a2a; }
+</style>

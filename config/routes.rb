@@ -14,9 +14,12 @@ Rails.application.routes.draw do
   resources :reports, only: [] do
     collection do
       get :income_statement
+      get :monthly_analysis
     end
     member do
       get :account_details
     end
   end
+
+  resources :journal_entries, only: [:show]
 end

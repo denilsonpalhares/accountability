@@ -1,0 +1,55 @@
+<%
+  row_class = case
+    when account[:alias]&.include?('sicoob') then 'row-sicoob'
+    when account[:alias]&.include?('nubank') then 'row-nubank'
+    else ''
+  end
+  row_class += account[:is_analytic] ? ' analytic-row' : ' synthetic-row'
+%>
+
+<tr class="<%= row_class %>">
+  <td style="padding-left: <%= (level * 20) + 10 %>px; white-space: nowrap;" class="sticky-col">
+    <span class="account-code"><%= account[:code] %></span>
+    <% if account[:is_analytic] %>
+      <%= link_to account[:name], account_details_report_path(account[:id], year: @year, month: @month), class: "account-link" %>
+    <% else %>
+      <%= account[:name] %>
+    <% end %>
+  </td>
+  
+  <td class="text-right">
+    <% val = account[:opening_balance] %>
+    <% if val != 0 %>
+      <span class="<%= val > 0 ? 'pos-val' : 'neg-val' %>">
+        <%= number_with_precision(val.abs / 100.0, precision: 2, separator: ",", delimiter: ".") %>
+      </span>
+    <% else %>
+      <span class="text-muted-custom">-</span>
+    <% end %>
+  </td>
+
+  <td class="text-right text-info">
+    <% val = account[:debits] %>
+    <%= number_with_precision(val / 100.0, precision: 2, separator: ",", delimiter: ".") if val != 0 %>
+  </td>
+
+  <td class="text-right text-warning">
+    <% val = account[:credits] %>
+    <%= number_with_precision(val / 100.0, precision: 2, separator: ",", delimiter: ".") if val != 0 %>
+  </td>
+
+  <td class="text-right font-weight-bold">
+    <% val = account[:closing_balance] %>
+    <% if val != 0 %>
+      <span class="<%= val > 0 ? 'pos-val' : 'neg-val' %>">
+        <%= number_with_precision(val.abs / 100.0, precision: 2, separator: ",", delimiter: ".") %>
+      </span>
+    <% else %>
+      <span class="text-muted-custom">-</span>
+    <% end %>
+  </td>
+</tr>
+
+<% account[:children].each do |child| %>
+  <%= render 'monthly_analysis_row', account: child, level: level + 1 %>
+<% end %>

@@ -1,0 +1,9 @@
+#!/bin/bash
+set -e
+
+rails db:migrate:reset db:seed
+bundle exec ruby scratch/convert_to_csv.rb
+bundle exec ruby scratch/bulk_process_all.rb
+bin/rails balance:verify
+
+rails s
