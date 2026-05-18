@@ -97,8 +97,14 @@ accounts_tree = {
     "4.14" => { name: "Netflix", type: "EXPENSE", nature: "DEBIT", analytic: true, alias: "netflix" },
     "4.15" => { name: "Banco", type: "EXPENSE", nature: "DEBIT", analytic: true, alias: "banco" },
     "4.16" => { name: "Juros", type: "EXPENSE", nature: "DEBIT", analytic: true, alias: "juros" },
-    "4.17" => { name: "Juros", type: "EXPENSE", nature: "DEBIT", analytic: true, alias: "gasolina" },
-    "4.18" => { name: "Desconhecido", type: "EXPENSE", nature: "DEBIT", analytic: true, alias: "desconhecido" },
+    "4.18" => { name: "Carne", type: "EXPENSE", nature: "DEBIT", analytic: true, alias: "carne" },
+    "4.19" => { name: "Pão", type: "EXPENSE", nature: "DEBIT", analytic: true, alias: "pao" },
+    "4.20" => { name: "Farmácia", type: "EXPENSE", nature: "DEBIT", analytic: true, alias: "farmacia" },
+    "4.21" => { name: "Katara", type: "EXPENSE", nature: "DEBIT", analytic: true, alias: "katara" },    
+    "4.22" => { name: "Reserva Geral", type: "EXPENSE", nature: "DEBIT", analytic: true, alias: "reserva_geral" },
+    "4.23" => { name: "Aikido", type: "EXPENSE", nature: "DEBIT", analytic: true, alias: "aikido" },
+    "4.24" => { name: "Desconhecido", type: "EXPENSE", nature: "DEBIT", analytic: true, alias: "desconhecido" },
+
     
     
   }}

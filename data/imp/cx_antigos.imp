@@ -1,0 +1,11 @@
+id,date,description,value,type,details,counter_account
+0001202301,01/01/2023,"Compras",80000,C,,compras
+0002202301,01/01/2023,"Carne",40000,C,,carne
+0003202301,01/01/2023,"Pão",20000,C,,pao
+0004202301,01/01/2023,"Farmácia",10000,C,,farmacia
+0005202301,01/01/2023,"Katara",20000,C,,katara
+0006202301,01/01/2023,"Reserva Geral",20000,C,,reserva_geral
+0007202301,01/01/2023,"Aikido",20000,C,,aikido
+0008202301,01/01/2023,"Combustível",20000,C,,combustivel
+0009202301,01/01/2023,"Sexta Feliz",20000,C,,sff
+

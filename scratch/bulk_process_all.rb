@@ -2,7 +2,11 @@
 require File.expand_path('../../config/environment', __FILE__)
 
 data_dir = Rails.root.join('data')
-mapping_path = data_dir.join('mapping.yml')
+imp_dir = data_dir.join('imp')
+raw_dir = data_dir.join('raw')
+config_dir = data_dir.join('config')
+output_dir = data_dir.join('output')
+mapping_path = config_dir.join('mapping.yml')
 
 unless File.exist?(mapping_path)
   puts "Arquivo mapping.yml não encontrado em #{mapping_path}"
@@ -18,12 +22,31 @@ puts "Padrões encontrados: #{patterns.join(', ')}"
 all_entries = []
 processed_files = Set.new
 
+# Processa primeiro os arquivos .imp de data/imp/
+Dir.glob(File.join(imp_dir, '*.imp'), File::FNM_CASEFOLD).sort.each do |file_path|
+  next if processed_files.include?(file_path)
+  
+  puts "Processando arquivo: #{File.basename(file_path)}"
+  extractor = TransactionExtractorService.new(file_path)
+  raw_transactions = extractor.extract
+  
+  if raw_transactions.empty?
+    puts "  ⚠️ Nenhuma transação extraída."
+    next
+  end
+
+  categorizer = TransactionCategorizerService.new(File.basename(file_path))
+  categorized_transactions = categorizer.categorize(raw_transactions)
+  
+  all_entries.concat(categorized_transactions)
+  processed_files << file_path
+end
+
+# Depois processa os arquivos originais de data/raw/
 patterns.each do |pattern|
-  Dir.glob(File.join(data_dir, pattern), File::FNM_CASEFOLD).sort.each do |file_path|
+  Dir.glob(File.join(raw_dir, pattern), File::FNM_CASEFOLD).sort.each do |file_path|
     next if processed_files.include?(file_path)
-    # Only process CSV for now as per user preference for this script type, 
-    # but we can allow others if they are in mapping
-    next unless ['.csv', '.txt', '.pdf', '.imp'].include?(File.extname(file_path).downcase)
+    next unless ['.csv', '.txt', '.pdf'].include?(File.extname(file_path).downcase)
     
     puts "Processando arquivo: #{File.basename(file_path)}"
     extractor = TransactionExtractorService.new(file_path)
@@ -48,7 +71,7 @@ if all_entries.empty?
 end
 
 output_filename = "all_transactions.json"
-output_path = File.join(data_dir, output_filename)
+output_path = output_dir.join(output_filename)
 File.write(output_path, JSON.pretty_generate(all_entries.sort_by { |e| [e[:date], e[:id]] }))
 
 puts "\nProcessamento concluído!"

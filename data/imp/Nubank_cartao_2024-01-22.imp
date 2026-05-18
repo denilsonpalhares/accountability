@@ -1,0 +1,19 @@
+id,date,description,value,type,details,counter_account
+99e5b9b02ff31,15/12/2023,Geovane Pneus - Parcela 4/6,186.67,C,,desconhecido
+077a9612ec542,15/12/2023,Samsung *Samsung - Parcela 6/10,174.93,C,,desconhecido
+41d811c54aab3,15/12/2023,Petlove*Order21821441 - Parcela 1/3,118.81,C,,desconhecido
+cefa382e8745d,18/12/2023,Netflix.Com,55.90,C,,netflix
+aa18842ae0534,22/12/2023,Saldo em atraso,599.47,C,,desconhecido
+5d08de4894ae1,22/12/2023,Crédito de atraso,599.47,D,,desconhecido
+c319632b3bda5,28/12/2023,Multa de atraso,12.03,C,,desconhecido
+83f1aa6b40e78,28/12/2023,IOF de atraso,2.58,C,,desconhecido
+1f1a109ca53e9,28/12/2023,Juros de dívida encerrada,33.29,C,,desconhecido
+5e9d37a3f38b9,28/12/2023,Encerramento de dívida,33.29,D,,desconhecido
+a3f821570a5bb,28/12/2023,Juros de atraso,18.66,C,,desconhecido
+0b06e77798925,28/12/2023,Pagamento recebido,599.48,D,,desconhecido
+c1b3eb93302a1,30/12/2023,Allianz Seguros S/A,149.63,C,,desconhecido
+615075ee20043,30/12/2023,Steamgames.Com,52.06,C,,desconhecido
+03e6b8c9b9723,30/12/2023,"IOF de ""Steamgames.Com""",2.80,C,,desconhecido
+533842c1c92c5,01/01/2024,Digitalocean.Com,30.21,C,,desconhecido
+12b374b438e4c,01/01/2024,"IOF de ""Digitalocean.Com""",1.62,C,,desconhecido
+e3cd61babc244,03/01/2024,Amazon Marketplace,249.90,C,,desconhecido

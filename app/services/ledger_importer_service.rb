@@ -15,6 +15,8 @@ class LedgerImporterService
     skipped = 0
     errors = []
 
+    validate_accounts!(data)
+
     ActiveRecord::Base.transaction do
       data.each do |transaction|
         # Busca a entrada pelo ID único para evitar duplicidade
@@ -26,7 +28,12 @@ class LedgerImporterService
         end
 
         begin
-          description_text = transaction['description'] + (transaction['details'] ? " - #{transaction['details']}" : "")
+          description_parts = []
+          description_parts << transaction['description'] if transaction['description'] && !transaction['description'].empty?
+          description_parts << transaction['details'] if transaction['details'] && !transaction['details'].empty?
+          description_text = description_parts.join(' - ')
+          description_text = "[sem descrição]" if description_text.empty?
+
           if transaction['cost_center'] && !transaction['cost_center'].empty?
             description_text += " [CC: #{transaction['cost_center']}]"
           end
@@ -83,5 +90,19 @@ class LedgerImporterService
     end
 
     { imported: imported, skipped: skipped, errors: errors }
+  end
+
+  private
+
+  def validate_accounts!(data)
+    known_aliases = Account.where(entity: @entity).pluck(:alias).to_set
+
+    missing = data.flat_map do |t|
+      [t['account_alias'], t['counter_account'].presence || 'desconhecido']
+    end.uniq.reject { |a| known_aliases.include?(a) }
+
+    return if missing.empty?
+
+    raise "Importação abortada — contas não encontradas: #{missing.join(', ')}"
   end
 end

@@ -2,6 +2,21 @@ require 'pdf-reader'
 require 'csv'
 
 class TransactionExtractorService
+  PT_MONTHS = {
+    'JANEIRO' => 1,  'JAN' => 1,
+    'FEVEREIRO' => 2, 'FEV' => 2,
+    'MARÇO' => 3,    'MAR' => 3,
+    'ABRIL' => 4,    'ABR' => 4,
+    'MAIO' => 5,     'MAI' => 5,
+    'JUNHO' => 6,    'JUN' => 6,
+    'JULHO' => 7,    'JUL' => 7,
+    'AGOSTO' => 8,   'AGO' => 8,
+    'SETEMBRO' => 9, 'SET' => 9,
+    'OUTUBRO' => 10, 'OUT' => 10,
+    'NOVEMBRO' => 11, 'NOV' => 11,
+    'DEZEMBRO' => 12, 'DEZ' => 12
+  }.freeze
+
   def initialize(file_path)
     @file_path = file_path
     @extension = File.extname(file_path).downcase
@@ -17,9 +32,18 @@ class TransactionExtractorService
       extract_from_csv(text)
     elsif @extension == '.txt'
       extract_from_txt(text)
+    elsif @extension == '.pdf' && File.basename(@file_path) =~ /\ANU_909/i
+      extract_from_nubank_pdf(text)
     else
       extract_from_pdf(text)
     end
+  end
+
+  def extract_metadata
+    return {} unless File.exist?(@file_path) && @extension == '.pdf'
+
+    text = extract_text
+    extract_pdf_metadata(text)
   end
 
   private
@@ -34,6 +58,109 @@ class TransactionExtractorService
       text << "\n"
     end
     text
+  end
+
+  def extract_from_nubank_pdf(text)
+    transactions = []
+
+    period_end = parse_nubank_period_end(text)
+
+    # Rendimento líquido → lançamento de juros (apenas para extratos mensais completos)
+    if period_end && period_end == period_end.end_of_month
+      rend_match = text.match(/Rendimento\s+l[íi]quido\s+\+?\s*([\d\.\s]+,\d{2})/i)
+      if rend_match
+        rend_cents = (rend_match[1].gsub(/[\.\s]/, '').gsub(',', '.').to_f * 100).round
+        if rend_cents > 0
+          transactions << {
+            date:                period_end,
+            description:         'Rendimento líquido',
+            details:             nil,
+            document:            nil,
+            value:               rend_cents,
+            raw_nature:          'DEBIT',
+            raw_line:            rend_match[0],
+            line_index:          0,
+            txt_counter_account: 'juros'
+          }
+        end
+      end
+    end
+
+    # Trabalha apenas dentro da seção "Movimentações"
+    mov_idx    = text.index(/Movimenta[çc][õo]es/i)
+    return transactions unless mov_idx
+    footer_idx = text.index(/O saldo l[íi]quido/i) || text.length
+    section    = text[mov_idx...footer_idx]
+
+    lines = section.split("\n").map(&:strip).reject(&:empty?)
+
+    # Cabeçalho com data: "DD MON YYYY Total de entradas/saídas +/- X,XX"
+    dated_re    = /\A(\d{2})\s+([A-Z]{3})\s+(\d{4})\s+Total de (entradas|sa[íi]das)\s+[+\-]\s*([\d\.\s]+,\d{2})/i
+    # Cabeçalho sem data (herda a data anterior): "Total de entradas/saídas +/- X,XX"
+    dateless_re = /\ATotal de (entradas|sa[íi]das)\s+[+\-]\s*([\d\.\s]+,\d{2})/i
+
+    current_date = nil
+    i = 0
+
+    while i < lines.size
+      line = lines[i]
+
+      if (m = line.match(dated_re))
+        current_date = Date.new(m[3].to_i, PT_MONTHS[m[2].upcase], m[1].to_i)
+        direction    = m[4]
+        value_str    = m[5]
+      elsif (m = line.match(dateless_re))
+        direction = m[1]
+        value_str = m[2]
+      else
+        i += 1
+        next
+      end
+
+      raw_nature  = direction.downcase.include?('entrada') ? 'DEBIT' : 'CREDIT'
+      value_cents = (value_str.gsub(/[\.\s]/, '').gsub(',', '.').to_f * 100).round
+
+      i += 1
+
+      # Coleta linhas de detalhe até o próximo cabeçalho
+      detail_lines = []
+      while i < lines.size &&
+            !lines[i].match(dated_re) &&
+            !lines[i].match(dateless_re)
+        detail_lines << lines[i]
+        i += 1
+      end
+
+      # Remove linhas que são só valores numéricos (repetem o total do cabeçalho)
+      detail_lines.reject! { |l| l =~ /\A[+\-]?\s*[\d\.\s]+,\d{2}\z/ }
+
+      description  = detail_lines.shift&.gsub(/\s{2,}/, ' ')&.strip || ''
+      full_details = detail_lines.map { |l| l.gsub(/\s{2,}/, ' ').strip }.join(' | ')
+
+      next unless current_date
+
+      transactions << {
+        date:        current_date,
+        description: description,
+        details:     full_details.empty? ? nil : full_details,
+        document:    nil,
+        value:       value_cents,
+        raw_nature:  raw_nature,
+        raw_line:    line,
+        line_index:  transactions.size
+      }
+    end
+
+    transactions
+  end
+
+  def parse_nubank_period_end(text)
+    mon_re = PT_MONTHS.keys.join('|')
+    m = text.match(/a\s*(\d{2})\s*(?:DE\s*)?(#{mon_re})\s*(?:DE\s*)?(\d{4})/i)
+    return nil unless m
+    Date.new(m[3].to_i, PT_MONTHS[m[2].upcase], m[1].to_i)
+  rescue
+    nil
   end
 
   def extract_from_pdf(text)
@@ -53,7 +180,7 @@ class TransactionExtractorService
       # Tenta capturar um valor isolado que pode pertencer à próxima transação
       # Aceita ponto, espaço ou nada como separador de milhar
       # IMPORTANTE: o check !~ deve vir ANTES do =~ para não sobrescrever $1/$2
-      if line !~ %r{^\d{2}/\d{2}} && line =~ /^([-+]?\d{1,3}(?:[\.\s]?\d{3})*,\d{2})\s*([DC])?$/
+      if line !~ %r{^(?:\d{2}/\d{2}|\d{2}\s+[A-Z]{3}\s+\d{4})} && line =~ /^([-+]?\d{1,3}(?:[\.\s]?\d{3})*,\d{2})\s*([DC])?$/
         pending_value = $1
         pending_suffix = $2
         i += 1
@@ -67,7 +194,17 @@ class TransactionExtractorService
         value_str = $3
         suffix = $4
         has_asterisk = $5
-        
+      elsif line =~ %r{^(\d{2})\s+([A-Z]{3})\s+(\d{4})\s+(.*?)(?:\s+([-+]?\s*\d{1,3}(?:[\.\s]?\d{3})*,\d{2}))?$}
+        date_dm = "#{$1} #{$2} #{$3}"
+        description = $4.strip
+        value_str = $5
+        suffix = nil
+        has_asterisk = nil
+      else
+        i += 1
+        next
+      end
+
         # Se não encontrou valor na linha, tenta usar o valor pendente que veio de cima
         if value_str.nil? && pending_value
           value_str = pending_value
@@ -98,8 +235,10 @@ class TransactionExtractorService
         i += 1
         details = []
         
-        # Lookahead: captura as próximas linhas que NÃO começam com data DD/MM
-        while i < lines.size && lines[i] !~ %r{^\d{2}/\d{2}}
+        # Lookahead: captura as próximas linhas que NÃO começam com data DD/MM ou DD MON AAAA
+        # nem com texto de rodapé típico de extrato
+        footer_regex = %r{^(?:O saldo líquido|Não nos responsabilizamos|Asseguramos a autenticidade|NuFinanceira|NuPagamentos|Extrato gerado dia|Tem alguma dúvida|Caso a solução fornecida|Atendimento|CNPJ:)}i
+        while i < lines.size && lines[i] !~ %r{^(?:\d{2}/\d{2}|\d{2}\s+[A-Z]{3}\s+\d{4})} && lines[i] !~ footer_regex
           details << lines[i]
           i += 1
         end
@@ -134,8 +273,10 @@ class TransactionExtractorService
                        'CREDIT'
                      elsif suffix == 'C'
                        'DEBIT'
-                     else
+                     elsif value_str.strip.start_with?('-')
                        'DEBIT'
+                     else
+                       'CREDIT'
                      end
 
         full_details = details.join(" | ")
@@ -143,8 +284,15 @@ class TransactionExtractorService
         doc_match = full_details.match(/(\d{2,3}[\.\s]\d{3}[\.\s]\d{3}[\/\s]\d{4}[-\s]\d{2}|\d{3}[\.\s]\d{3}[\.\s]\d{3}[-\s]\d{2})/)
         document = doc_match ? doc_match[0] : nil
 
+        parsed_date = if date_dm.include?('/')
+                        Date.parse("#{date_dm}/#{year}")
+                      else
+                        day, mon_str, yr = date_dm.split
+                        Date.new(yr.to_i, PT_MONTHS.fetch(mon_str.upcase), day.to_i)
+                      end
+
         transactions << {
-          date: Date.parse("#{date_dm}/#{year}"),
+          date: parsed_date,
           description: description,
           details: full_details,
           document: document,
@@ -153,9 +301,6 @@ class TransactionExtractorService
           raw_line: line,
           line_index: current_line_idx
         }
-      else
-        i += 1
-      end
     end
     transactions
   end
@@ -204,13 +349,13 @@ class TransactionExtractorService
       date_str = row_hash['date'] || row_hash['data']
       next if date_str.nil? || date_str.empty?
       
-      description = row_hash['description'] || row_hash['descricao'] || row_hash['title']
+      description = row_hash['description'] || row_hash['descricao'] || row_hash['descrição'] || row_hash['title']
       value_str = row_hash['value'] || row_hash['valor'] || row_hash['amount']
-      
+
       type_str = row_hash['type'] || row_hash['tipo']
       details = row_hash['details'] || row_hash['detalhes']
       counter_account = row_hash['counter_account'] || row_hash['contra_conta'] || row_hash['contra conta']
-      provided_id = row_hash['id']
+      provided_id = row_hash['id'] || row_hash['identificador']
       cost_center = row_hash['cost_center'] || row_hash['centro_custo'] || row_hash['centro de custo']
 
       value_str = value_str.to_s.strip
@@ -256,5 +401,18 @@ class TransactionExtractorService
     end
     
     transactions
+  end
+
+  def extract_pdf_metadata(text)
+    metadata = {}
+
+    metadata[:end_date] = parse_nubank_period_end(text)
+
+    balance_match = text.match(/Saldo\s+final\s+do\s+per[íi]odo\s+([+-]?\d{1,3}(?:[\.\s]?\d{3})*,\d{2})/i)
+    if balance_match
+      metadata[:balance] = (balance_match[1].gsub(/[\.\s]/, '').gsub(',', '.').to_f * 100).round.abs
+    end
+
+    metadata
   end
 end

@@ -1,0 +1,251 @@
+# Configuração de vínculo entre arquivos PDF e contas contábeis
+# Este arquivo define como os arquivos na pasta data/ devem ser processados.
+
+mappings:
+  - pattern: "sicoob_*.pdf"
+    account_alias: "sicoob"
+    description: "Extrato Bancário Sicoob"
+    # Define como interpretar os valores do PDF:
+    # Em uma conta de ATIVO (como sicoob):
+    # - Valores que aumentam o saldo (depósitos, recebimentos) são DÉBITO.
+    # - Valores que diminuem o saldo (pagamentos, transferências) são CRÉDITO.
+    rules:
+      positive_is: "DEBIT"
+      negative_is: "CREDIT"
+
+  - pattern: "cx_*.pdf"
+    account_alias: "caixa_geral"
+    description: "Gastos a partir do caixa"
+    rules:
+      positive_is: "DEBIT"
+      negative_is: "CREDIT"
+
+  - pattern: "cx_*.{csv,imp}"
+    account_alias: "caixa_geral"
+    description: "Gastos a partir do caixa (CSV/IMP)"
+    rules:
+      positive_is: "DEBIT"
+      negative_is: "CREDIT"
+
+
+  - pattern: "sicoob_cartao*"
+    account_alias: "sicoob_cartao"
+    description: "Fatura de Cartão de Crédito Sicoob"
+    # Em uma conta de PASSIVO (como cartao_sicoob):
+    # - Valores que aumentam a dívida (compras) são CRÉDITO.
+    # - Valores que diminuem a dívida (pagamentos da fatura) são DÉBITO.
+    rules:
+      purchase_is: "CREDIT"
+      payment_is: "DEBIT"
+
+  - pattern: "nu_909*.{csv,imp}"
+    account_alias: "nubank"
+    description: "Extrato Bancário Nubank"
+    rules:
+      positive_is: "DEBIT"
+      negative_is: "CREDIT"
+
+  - pattern: "sicoob_*.{csv,imp}"
+    account_alias: "sicoob"
+    description: "Extrato Bancário Sicoob (CSV)"
+    rules:
+      positive_is: "DEBIT"
+      negative_is: "CREDIT"
+
+  - pattern: "nubank_cartao_*"
+    account_alias: "nubank_cartao"
+    description: "Fatura de Cartão de Crédito Nubank (CSV)"
+    rules:
+      purchase_is: "CREDIT"
+      payment_is: "DEBIT"
+
+description_mappings:
+  juros:
+    - "Rendimento líquido"
+
+  energia:
+   - "DÉB.CNV.EN.ELET.GAS"
+   - "CEMIG"
+   - "06.981.180 0001-16"
+  internet: 
+   - "31.748.174 0001-60"
+   - "05.804.309 0001-58"
+  agua: "DÉB.CONV.SANEAMENTO"
+  
+  netflix: "Netflix"
+  nubank:
+    - "Pagamento Pix | ***.414.176-** | DOC.: Pix"
+    - "***.414.176-**"
+  acsiv:
+   - "ACSIV SISTEMAS LTDA"
+   - "***.636.236-**"
+   - "32.602.300 0001-37"
+   - "Alisson César da Silva Viegas"
+
+
+  caixa_geral:
+   - "DÉB.SAQUE INTERCRED"
+   - "SAQ S/ CARTÃO"
+   - "SAQUE NA AGENCIA"
+   - "DÉB.SAQUE INTERCRE"
+  carro: 
+    - "DÉB. CONV. SEGUROS"
+    - "EQUIPAR SOM E ACESSORIOS LTDA "
+    - "ALLIANZ"
+    - "64.386.022 0001-14"
+    - "SILVIANO VELOSO"
+  
+  celular: 
+   - "09.614.276 0001-34"
+   - "02.421.421 0001-11"
+   - "DÉB.CONV.TELECOMUN."
+
+  salario_alfenas: 
+    - "CONFECCOES RICARDO VIEGAS LTDA"
+    - "10.212.854 0001-95"
+    - "FACILITA ADMINISTRACAO DE ATIVOS DE | 35.772.114 0001-34"
+  
+  banco:
+    - "ASSOC INT CAP PARC"
+    - "DEB.PARC.SUBS/INTEG"
+  salario_lavras: 
+    - "CONFECCOES VIEGAS LTDA"
+    - "35.154.399 0001-97"
+    - "35.772.114 0001-34"
+    - "08.306.824 0001-04"
+    - "05.880.913 0001-63"
+
+  salario_ouro_branco: "CPF: 038.990.346-94"
+  denilson_pessoal: 
+    - "***.288.476-**"
+    - "***.537.946-**"
+    - "BARBEARIA FLAVIO"
+    - "***.260.736-**"
+    - "26.745.518 0001-48"
+    - "14.900.426 0001-06"
+    - "92.666.056 0001-06"
+    - "32.246.162 0001-09"
+    - "ao cariru"
+  casa: 
+    - "Casa"
+    - " ***.266.756-**"
+    - "53.794.226 0001-78"
+    - "COMERCIO MATERIAIS CONSTRUCAO"
+  salario_itauna: 
+   - "008.311.246-44"
+   - "056.217.266-18"
+   - "DEP.DINHEIRO INTERC - DOC.: 4092"
+   - "DEP.DINHEIRO INTERC - DOC.: 4030"
+   - "DEP.DINHEIRO INTERC - DOC.: 4092"
+   - "LIBER.DEPÓSITO BLOQ - DOC.: 4101"
+   - "122.579.006-93"
+   - "154.834.186-03"
+   - "113.521.126-47"
+   - "117.942.226-00"
+   - "004.951.506-30"
+   - "099.557.306-92"
+   - "158.106.196-06"
+   - "016.328.236-67"
+
+  salario_nova_serrana: 
+    - "066.427.766-74"
+    - "053.864.086-31"
+  salario_lafaiete: "152.985.576-43"
+  salario_mariana: "070.325.176-76"
+
+  salario_lafaiete2: "153.651.786-02"
+  salario_betim: 
+    - "124.350.696-26"
+    - "DÉB.TIT.COMPE.EFETI - DOC.: 2097621"
+    - "701.557.006-85"
+    - "***.739.156-**"
+
+  salario_para_de_minas: 
+    - "140.190.076-32"
+    - "03.705.242 0001-79"
+
+  salario_divinopolis:
+    - "168.644.876-62"
+    - "749.334.696-87"
+    - "025.401.756-86"
+  unimed:
+    - "***.483.396-**"
+    - "uni"
+  salario_congonhas:
+    - "045.278.666-56"
+  geraldo_transferencia: 
+    - "FAV.: GERALDO MAGELA MARIANO"
+    - "GERALDO MAGELA MARIANO"
+  vinicius_transferencia: 
+    - "***.168.016-**"
+    - "FAV.: VINICIUS PEREIRA PALHARES"
+
+    
+  fillipe_transferencia: 
+    - "DEB.EMI.TED MSM.TIT"
+    - "140.447.126-03"
+    - "***.922.106-**"
+    
+  impostos: 
+    - "DÉB.CONV.ORGÃOS GOV"
+    - "18.715.615 0001-60"
+    - "DÉB.CONV.PREFEITURA"
+    - "DÉB.CONV.PREFEITURA"
+  sff:
+    - "JASMO EUSTAQUIO DA SILVA"
+    - "10.258.942 0001-28"
+    - "14.380.200 0001-21"
+    - "26.745.518 0001-48"
+
+
+  compras:
+    - "CASA RENA "
+    - "17.299.280 0001-83"
+    - "04.737.552 0002-19"
+    - "18.814.376 0001-03"
+    
+  rdc:
+    - "RDC"
+    - "TRANSF CONTA INVEST"
+
+  geraldo_maracuja:
+    - "maracuja"
+    - "21.780.716 0001-29"
+    - "48.580.699 0001-32"
+    - "COMERCIAL SOARES E FILHO LTDA"
+    - "***.927.046-**"
+    - "02.776.036 0001-97"
+    - "***.047.706-**"
+    - "***.233.466-**"
+
+
+  
+
+  antonio_pedro_transferencia:
+    - "ANTONIO PEDRO BATISTA"
+
+  gasolina:
+    - "Auto Posto Trevo"
+    - "54.601.357 0001-54"
+    - "11.449.228 0001-80"
+     
+  prosisco:
+    - "16.868.770 0001-90"
+    - "PROSISCO PROJETOS ENGENHARIA"
+
+  sicoob_cartao:
+    - "DBAUTO VIS"
+
+
+  hubs_pagamentos_transferencia:
+    - "06.375.668 0003-61"
+    - "33.630.661 0001-50"
+    - "44.783.669 0001-72"
+    - "13.492.000 0001-06"
+    - "05.570.714 0001-59"
+    - "09.376.495 0001-22"
+    - "13.427.325 0001-05"
+    - "18.727.053 0001-74"
+    - "40.571.694 0001-31"
+    - "13.966.572 0001-71"
+    

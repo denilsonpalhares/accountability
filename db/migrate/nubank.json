@@ -1,13 +1,153 @@
 [
   {
+    "year": 2023,
+    "month": 1,
+    "balance": 195
+  },
+  {
+    "year": 2023,
+    "month": 2,
+    "balance": 0
+  },
+  {
+    "year": 2023,
+    "month": 3,
+    "balance": 0
+  },
+  {
+    "year": 2023,
+    "month": 4,
+    "balance": 0
+  },
+  {
+    "year": 2023,
+    "month": 5,
+    "balance": 4900
+  },
+  {
+    "year": 2023,
+    "month": 6,
+    "balance": 0
+  },
+  {
+    "year": 2023,
+    "month": 9,
+    "balance": 598
+  },
+  {
+    "year": 2023,
+    "month": 10,
+    "balance": 604
+  },
+  {
+    "year": 2023,
+    "month": 11,
+    "balance": 105
+  },
+  {
+    "year": 2023,
+    "month": 12,
+    "balance": 106
+  },
+  {
     "year": 2024,
     "month": 1,
     "balance": 107
   },
   {
     "year": 2024,
+    "month": 3,
+    "balance": 108
+  },
+  {
+    "year": 2024,
+    "month": 4,
+    "balance": 109
+  },
+  {
+    "year": 2024,
+    "month": 5,
+    "balance": 109
+  },
+  {
+    "year": 2024,
+    "month": 6,
+    "balance": 110
+  },
+  {
+    "year": 2024,
     "month": 7,
     "balance": 111
+  },
+  {
+    "year": 2024,
+    "month": 8,
+    "balance": 111
+  },
+  {
+    "year": 2024,
+    "month": 9,
+    "balance": 113
+  },
+  {
+    "year": 2024,
+    "month": 10,
+    "balance": 113
+  },
+  {
+    "year": 2024,
+    "month": 11,
+    "balance": 114
+  },
+  {
+    "year": 2024,
+    "month": 12,
+    "balance": 15
+  },
+  {
+    "year": 2025,
+    "month": 3,
+    "balance": 15
+  },
+  {
+    "year": 2025,
+    "month": 4,
+    "balance": 15
+  },
+  {
+    "year": 2025,
+    "month": 5,
+    "balance": 16
+  },
+  {
+    "year": 2025,
+    "month": 6,
+    "balance": 16
+  },
+  {
+    "year": 2025,
+    "month": 7,
+    "balance": 16
+  },
+  {
+    "year": 2025,
+    "month": 11,
+    "balance": 16
+  },
+  {
+    "year": 2026,
+    "month": 1,
+    "balance": 16
+  },
+  {
+    "year": 2026,
+    "month": 2,
+    "balance": 152
+  },
+  {
+    "year": 2026,
+    "month": 3,
+    "balance": 65759
   },
   {
     "year": 2026,

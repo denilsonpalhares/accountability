@@ -45,8 +45,8 @@ class TransactionCategorizerService
       transactions << {
         id: transaction_id,
         date: raw[:date],
-        description: raw[:description],
-        details: raw[:details],
+        description: raw[:description] || '',
+        details: raw[:details] || '',
         document: raw[:document],
         value: raw[:value],
         nature: nature,
@@ -63,15 +63,25 @@ class TransactionCategorizerService
   private
 
   def load_mapping
-    config_path = Rails.root.join('data', 'mapping.yml')
+    config_path = Rails.root.join('data', 'config', 'mapping.yml')
     return {} unless File.exist?(config_path)
     YAML.load_file(config_path)
   end
 
   def find_mapping
     @mapping['mappings']&.find do |m|
-      File.fnmatch(m['pattern'], @file_name, File::FNM_CASEFOLD)
+      expanded_patterns(m['pattern']).any? do |pattern|
+        File.fnmatch(pattern, @file_name, File::FNM_CASEFOLD)
+      end
     end
+  end
+
+  def expanded_patterns(pattern)
+    return [pattern] unless pattern.include?('{') && pattern.include?('}')
+
+    prefix, rest = pattern.split('{', 2)
+    choices, suffix = rest.split('}', 2)
+    choices.split(',').map { |choice| prefix + choice + suffix }
   end
 
   def find_counter_account(text)

@@ -10,6 +10,9 @@ load Rails.root.join("db", "seeds", "accounts.rb")
 # 2. SICOOB Balances
 load Rails.root.join("db", "seeds", "sicoob_balances.rb")
 
+# 3. Nubank Balances
+load Rails.root.join("db", "seeds", "nubank_balances.rb")
+
 # 3. Journal Entries (if needed, currently empty in previous version)
 # journal_entries_data = []
 # ... logic to seed journal entries ...

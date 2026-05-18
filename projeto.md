@@ -46,11 +46,24 @@ bin/brakeman --quiet --no-pager  # Análise de segurança
 
 ## Pipeline de importação (via Rails runner)
 
+### 1. Processamento de arquivos (CSV → IMP)
+
+```bash
+bin/rails runner scratch/process_files.rb
+```
+
+Tarefa inicial do pipeline: processa todos os arquivos `.csv` e `.pdf` encontrados em `data/` usando `TransactionExtractorService` e `TransactionCategorizerService`, gerando arquivos `.imp` correspondentes. Levanta erro se:
+- Não conseguir extrair transações do arquivo
+- Não conseguir categorizar transações
+- Encontrar um `.csv` que já está no formato de importação (com cabeçalho `id, date, ...`)
+
+### 2. Importação consolidada (IMP → DB)
+
 ```bash
 bin/rails runner scratch/bulk_process_all.rb
 ```
 
-Script principal de ingestão de dados: lê `data/mapping.yml`, extrai transações de todos os arquivos correspondentes em `data/`, gera `data/all_transactions.json` e importa no banco sob a entidade `"Denilson"`.
+Script principal de ingestão de dados: lê `data/mapping.yml`, extrai transações de todos os arquivos `.csv`, `.imp`, `.txt` e `.pdf` encontrados em `data/`, gera `data/all_transactions.json` e importa no banco sob a entidade `"Denilson"`.
 
 ## Pipeline de importação (services)
 
@@ -87,9 +100,20 @@ centro_custo opcional para eventos que necessitem serem agrupados em algum tag.
 
 ## Arquivos de dados (`data/`)
 
-- `mapping.yml` — configuração central: mapeamentos de arquivo para conta e de descrição para contra-conta.
-- `all_transactions.json` — saída consolidada do pipeline de importação; commitado como registro do que foi processado.
-- Extratos bancários (CSV, PDF, IMP) — nomeados por convenção como `sicoob_YYYY_M.csv`, `sicoob_cartao_YYYY_M.csv`, `nu_909*.csv`, etc. Atualmente ignorados pelo git.
+Estrutura organizada em subpastas:
+
+- **`data/raw/`** — arquivos brutos baixados de terceiros (CSV, PDF, TXT). Estes são os dados originais que precisam ser processados.
+- **`data/imp/`** — arquivos processados no padrão de importação (`.imp`). Gerados por `process_files.rb` ou criados manualmente.
+- **`data/config/`** — arquivos de configuração e controle:
+  - `mapping.yml` — configuração central: mapeamentos de arquivo para conta e de descrição para contra-conta.
+- **`data/output/`** — arquivos de saída:
+  - `all_transactions.json` — saída consolidada do pipeline de importação; commitado como registro do que foi processado.
+
+### Convenções de nomenclatura
+
+- Arquivos `.imp` devem ser nomeados conforme a fonte: `sicoob_YYYY_M.imp`, `sicoob_cartao_YYYY_M.imp`, `nu_909*.imp`, `nubank_cartao_*.imp`
+- O prefixo do `.imp` define qual conta o evento será registrado (via padrão em `mapping.yml`)
+- Padrões `_cartao` indicam extratos de cartão de crédito (passivo); sem `_cartao` indicam contas bancárias (ativo)
 
 ## Scripts avulsos (`scratch/`)
 
