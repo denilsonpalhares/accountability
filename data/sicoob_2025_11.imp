@@ -1,4 +1,4 @@
-id,date,description,value,type,details,counter_account
+id,date,description,value,type,details,counter_account,centro_custo
 0f5f8f5fe276c,03/11/2025,PIX EMIT.OUTRA IF,10.00,C,Pagamento Pix | 09.614.276 0001-34 | 37999152217 | DOC.: Pix,celular
 70360ad6a43eb,03/11/2025,PIX EMIT.OUTRA IF,40.74,C,Pagamento Pix | 14.380.200 0001-21 | DOC.: Pix,sff
 86d321ae513a3,03/11/2025,PIX EMIT.OUTRA IF,9.00,C,Pagamento Pix | ***.537.946-** | DOC.: Pix,denilson_pessoal
@@ -22,7 +22,7 @@ dd2b71e858ad2,14/11/2025,DÉB.CONV.PREFEITURA,51.16,C,DOC.: 5436142,impostos
 fa6bd981c8eba,17/11/2025,DEP.DINHEIRO INTERC,900.00,D,CPF: 140.190.076-32 | ENVELOPE: 1839925888 | DOC.: 4034,salario_para_de_minas
 667055018a6f5,17/11/2025,PIX EMIT.OUTRA IF,12.00,C,Pagamento Pix | 09.614.276 0001-34 | 37999152217 | DOC.: Pix,celular
 96f16d4df6260,21/11/2025,PIX EMIT.OUTRA IF,176.19,C,Pagamento Pix | 14.380.200 0001-21 | DOC.: Pix,sff
-fd584a0ff7fc2,24/11/2025,DÉB.CONV.DEM.EMPRES,44.52,C,DOC.: DBAUTO VIS,sicoob_cartao
+fd584a0ff7fc2,24/11/2025,DÉB.CONV.DEM.EMPRES,44.52,C,DOC.: DBAUTO VIS,sicoob_cartao,2025_11
 a0c3de03103ac,24/11/2025,PIX EMIT.OUTRA IF,143.81,C,Pagamento Pix | 18.715.615 0001-60 | DOC.: Pix,impostos
 da71c84fadcd2,24/11/2025,DEP.DINHEIRO INTERC,900.00,D,CPF: 099.557.306-92 | ENVELOPE: 1979575006 | DOC.: 4117,salario_itauna
 29d5e68e3e19e,24/11/2025,DEP.DINHEIRO INTERC,800.00,D,CPF: 158.106.196-06 | DOC.: 4092,salario_itauna

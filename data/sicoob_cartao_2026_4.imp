@@ -1,7 +1,6 @@
 id,date,description,value,type,details,counter_account,centro_custo
 a6d1f9c83be457,12/08/2026,ANUIDADE VISA P,9.90,D,(3597) 08/12,,2026_04
 b3e8c2f17ad694,12/08/2026,DESC ANUIDADE USO VISA,9.90,C,,,2026_04
-c9f4a1d72be583,23/03/2026,PAGAMENTO DEBITO EM CONTA,560.31,D,,,2026_04
 d2b7e1f93ac468,14/07/2026,BRITANIA ECO*BritV,56.61,C,09/10 JOINVILLE,filipe_palhares,2026_04
 e8c1d5f74be329,13/08/2026,HTM *LigaCryptoV,92.77,C,08/12 Rio de Janei,filipe_palhares,2026_04
 f5a9c3d18be462,11/09/2026,MLP*Magalu CasaamV,83.89,C,08/10 COLATINA,filipe_palhares,2026_04

@@ -1,4 +1,4 @@
-id,date,description,value,type,details,counter_account
+id,date,description,value,type,details,counter_account,centro_custo
 d2c4670d00c87,06/10/2025,DÉB.CNV.EN.ELET.GAS,158.94,C,DOC.: CEMIG DIST,energia
 138d03d2deb29,06/10/2025,CRED.TR.CT.INTERCRE,900.00,D,REM.: CONFECCOES VIEGAS LTDA | Transferência Pix | CONFECCOES VIEGAS LTDA | 03.705.242 0001-79 | DOC.: 3180,salario_lavras
 686afa8e53e7f,07/10/2025,PIX EMIT.OUTRA IF,901.59,C,Pagamento Pix | ***.483.396-** | Unimed pai | DOC.: Pix,unimed
@@ -28,7 +28,7 @@ ab9fda084e375,17/10/2025,LIBER.DEPÓSITO BLOQ,5400.00,D,DOC.: 4101,desconhecido
 86a23a894f113,20/10/2025,PIX.EMIT.OUT IF-MSM,2193.46,C,Pagamento Pix | ***.447.126-** | parte Geraldo ap | DOC.: Pix,desconhecido
 185177503a229,20/10/2025,PIX EMIT.OUTRA IF,269.04,C,Pagamento Pix | ***.168.046-** | parte Geraldo ap | DOC.: Pix,desconhecido
 2357144a3ebb7,20/10/2025,PIX EMIT.OUTRA IF,3135.09,C,Pagamento Pix | ***.168.016-** | parte Geraldo ap | DOC.: Pix,vinicius_transferencia
-3491f71ac7038,22/10/2025,DÉB.CONV.DEM.EMPRES,452.16,C,DOC.: DBAUTO VIS,sicoob_cartao
+3491f71ac7038,22/10/2025,DÉB.CONV.DEM.EMPRES,452.16,C,DOC.: DBAUTO VIS,sicoob_cartao,2025_10
 61ed2146d9e5d,22/10/2025,DÉB.TIT.COMPE.EFETI,727.38,C,DOC.: 5312234,desconhecido
 2bbb163572e81,22/10/2025,DÉB.PGTO.BOLETO INT,452.16,C,DOC.: 5327197,desconhecido
 7486f5084ddd1,22/10/2025,DÉB.SAQUE INTERCRED,2000.00,C,DOC.: 4034,caixa_geral

@@ -13,7 +13,7 @@ mappings:
       positive_is: "DEBIT"
       negative_is: "CREDIT"
 
-  - pattern: "sicoob_cartao*.csv"
+  - pattern: "sicoob_cartao*"
     account_alias: "sicoob_cartao"
     description: "Fatura de Cartão de Crédito Sicoob"
     # Em uma conta de PASSIVO (como cartao_sicoob):
@@ -23,21 +23,21 @@ mappings:
       purchase_is: "CREDIT"
       payment_is: "DEBIT"
 
-  - pattern: "nubank_*.pdf"
+  - pattern: "nu_909*.{csv,imp}"
     account_alias: "nubank"
     description: "Extrato Bancário Nubank"
     rules:
       positive_is: "DEBIT"
       negative_is: "CREDIT"
 
-  - pattern: "sicoob_*.csv"
+  - pattern: "sicoob_*.{csv,imp}"
     account_alias: "sicoob"
     description: "Extrato Bancário Sicoob (CSV)"
     rules:
       positive_is: "DEBIT"
       negative_is: "CREDIT"
 
-  - pattern: "nubank_cartao_*.csv"
+  - pattern: "nubank_cartao_*"
     account_alias: "nubank_cartao"
     description: "Fatura de Cartão de Crédito Nubank (CSV)"
     rules:
@@ -63,7 +63,7 @@ description_mappings:
    - "***.636.236-**"
    - "32.602.300 0001-37"
 
-  impostos: "DÉB.CONV.PREFEITURA"
+
   caixa_geral:
    - "DÉB.SAQUE INTERCRED"
    - "SAQ S/ CARTÃO"
@@ -85,7 +85,7 @@ description_mappings:
     - "CONFECCOES RICARDO VIEGAS LTDA"
     - "10.212.854 0001-95"
     - "FACILITA ADMINISTRACAO DE ATIVOS DE | 35.772.114 0001-34"
-  sff: "26.745.518 0001-48"
+  
   banco:
     - "ASSOC INT CAP PARC"
     - "DEB.PARC.SUBS/INTEG"
@@ -171,10 +171,12 @@ description_mappings:
     - "DÉB.CONV.ORGÃOS GOV"
     - "18.715.615 0001-60"
     - "DÉB.CONV.PREFEITURA"
+    - "DÉB.CONV.PREFEITURA"
   sff:
     - "JASMO EUSTAQUIO DA SILVA"
     - "10.258.942 0001-28"
     - "14.380.200 0001-21"
+    - "26.745.518 0001-48"
 
 
   compras:

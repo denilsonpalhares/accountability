@@ -13,7 +13,7 @@ class TransactionExtractorService
     text = extract_text
     first_line = text.lines.first.to_s.strip.downcase
     
-    if @extension == '.csv' || first_line.start_with?('date,') || first_line.start_with?('data,')
+    if @extension == '.csv' || @extension == '.imp' || first_line.start_with?('date,') || first_line.start_with?('data,')
       extract_from_csv(text)
     elsif @extension == '.txt'
       extract_from_txt(text)
@@ -25,7 +25,7 @@ class TransactionExtractorService
   private
 
   def extract_text
-    return File.read(@file_path) if @extension == '.txt' || @extension == '.csv'
+    return File.read(@file_path) if @extension == '.txt' || @extension == '.csv' || @extension == '.imp'
 
     text = ""
     reader = PDF::Reader.new(@file_path)
@@ -204,8 +204,8 @@ class TransactionExtractorService
       date_str = row_hash['date'] || row_hash['data']
       next if date_str.nil? || date_str.empty?
       
-      description = row_hash['description'] || row_hash['descricao']
-      value_str = row_hash['value'] || row_hash['valor']
+      description = row_hash['description'] || row_hash['descricao'] || row_hash['title']
+      value_str = row_hash['value'] || row_hash['valor'] || row_hash['amount']
       
       type_str = row_hash['type'] || row_hash['tipo']
       details = row_hash['details'] || row_hash['detalhes']

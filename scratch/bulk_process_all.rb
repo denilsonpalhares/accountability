@@ -19,11 +19,11 @@ all_entries = []
 processed_files = Set.new
 
 patterns.each do |pattern|
-  Dir.glob(File.join(data_dir, pattern)).sort.each do |file_path|
+  Dir.glob(File.join(data_dir, pattern), File::FNM_CASEFOLD).sort.each do |file_path|
     next if processed_files.include?(file_path)
     # Only process CSV for now as per user preference for this script type, 
     # but we can allow others if they are in mapping
-    next unless ['.csv', '.txt', '.pdf'].include?(File.extname(file_path).downcase)
+    next unless ['.csv', '.txt', '.pdf', '.imp'].include?(File.extname(file_path).downcase)
     
     puts "Processando arquivo: #{File.basename(file_path)}"
     extractor = TransactionExtractorService.new(file_path)

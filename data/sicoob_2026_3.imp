@@ -1,4 +1,4 @@
-id,date,description,value,type,details,counter_account
+id,date,description,value,type,details,counter_account,centro_custo
 e9552651ab580,04/03/2026,PIX EMIT.OUTRA IF,80.40,C,Pagamento Pix | ***.168.046-** | carretinha imposto | DOC.: Pix,desconhecido
 fd82c6c15e54f,04/03/2026,DB.TR.C.DIF.TIT.INT,50.00,C,FAV.: 58.195.260 JOSE MARIA PEREIRA | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 5884269,desconhecido
 f5ef32f7ff9e8,04/03/2026,PIX EMIT.OUTRA IF,138.96,C,Pagamento Pix | 18.715.615 0001-60 | DOC.: Pix,impostos
@@ -10,7 +10,7 @@ e79b78e7d73c0,16/03/2026,DB.TR.C.DIF.TIT.INT,1148.00,C,FAV.: LUCIENE RAQUEL RODR
 09929e1bbda99,16/03/2026,PIX EMIT.OUTRA IF,21.50,C,Pagamento Pix | ***.537.946-** | starf 2ed | DOC.: Pix,denilson_pessoal
 b493d53b372cb,16/03/2026,DÉB.CONV.SANEAMENTO,682.25,C,DOC.: AGUAS PARA,agua
 e725a2a89c12e,17/03/2026,DB CONV MULTAS TRAN,176.09,C,DOC.: 5940749,desconhecido
-d4d3d6aef5d3a,23/03/2026,DÉB.CONV.DEM.EMPRES,560.31,C,DOC.: DBAUTO VIS,sicoob_cartao
+d4d3d6aef5d3a,23/03/2026,DÉB.CONV.DEM.EMPRES,560.31,C,DOC.: DBAUTO VIS,sicoob_cartao,2026_04
 1d172db04a32c,24/03/2026,DB.TR.C.DIF.TIT.INT,75.15,C,FAV.: CASA RENA S A | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 5972486,compras
 ff36614b9ebbd,24/03/2026,TRANSF. PIX SICOOB,50.00,C,FAV.: 39.573.361 JOSE AUGUSTO CESAR TAVA | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 5971233,desconhecido
 e97de9d94554b,24/03/2026,DB.TR.C.DIF.TIT.INT,552.03,C,FAV.: COMERCIO MATERIAIS CONSTRUCAO PARA | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 5970707,casa

@@ -70,7 +70,7 @@ class TransactionCategorizerService
 
   def find_mapping
     @mapping['mappings']&.find do |m|
-      File.fnmatch(m['pattern'], @file_name)
+      File.fnmatch(m['pattern'], @file_name, File::FNM_CASEFOLD)
     end
   end
 

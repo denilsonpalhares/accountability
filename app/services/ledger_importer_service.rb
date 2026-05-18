@@ -41,7 +41,7 @@ class LedgerImporterService
 
           # Alias primário
           account1 = Account.find_by!(entity: @entity, alias: transaction['account_alias'])
-          EntryLine.create!(
+          entry_line1 = EntryLine.create!(
             journal_entry: journal,
             account: account1,
             nature: transaction['nature'],
@@ -63,6 +63,11 @@ class LedgerImporterService
             cc = CostCenter.find_or_create_by!(entity: @entity, code: transaction['cost_center']) do |c|
               c.name = "Centro de custo #{transaction['cost_center']}"
             end
+            EntryLineCostCenter.create!(
+              entry_line: entry_line1,
+              cost_center: cc,
+              value: transaction['value']
+            )
             EntryLineCostCenter.create!(
               entry_line: entry_line2,
               cost_center: cc,

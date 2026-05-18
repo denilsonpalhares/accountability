@@ -1,4 +1,4 @@
-id,date,description,value,type,details,counter_account
+id,date,description,value,type,details,counter_account,centro_custo
 b2e9a73c5c041,01/09/2025,PIX.EMIT.OUT IF-MSM,200.00,C,Pagamento Pix | ***.447.126-** | churr thais | DOC.: Pix,desconhecido
 4d097276bce73,01/09/2025,SAQ S/ CARTÃO,2000.00,C,SAQ.DIG. NOME: FILLIPE PEREIRA PALHARES | CPF: 14 | DOC.: 0003ATM,caixa_geral
 a0a2d9b4807ab,08/09/2025,DÉB.CNV.EN.ELET.GAS,153.55,C,DOC.: CEMIG DIST,energia
@@ -22,7 +22,7 @@ a2d37576d9ced,17/09/2025,DEP.DINHEIRO INTERC,600.00,D,CPF: 154.834.186-03 | ENVE
 79f7e1a09eb56,17/09/2025,DEP.DINHEIRO INTERC,300.00,D,CPF: 154.834.186-03 | ENVELOPE: 1839924543 | DOC.: 4034,salario_itauna
 6e995a50a39eb,17/09/2025,DÉB.SAQUE INTERCRED,1500.00,C,DOC.: 4034,caixa_geral
 e9483691c1634,19/09/2025,PIX EMIT.OUTRA IF,262.00,C,Pagamento Pix | ***.155.846-** | DOC.: Pix,desconhecido
-69378fff26cc4,22/09/2025,DÉB.CONV.DEM.EMPRES,343.16,C,DOC.: DBAUTO VIS,sicoob_cartao
+69378fff26cc4,22/09/2025,DÉB.CONV.DEM.EMPRES,343.16,C,DOC.: DBAUTO VIS,sicoob_cartao,2025_09
 3e8a3979f686c,22/09/2025,PIX EMIT.OUTRA IF,169.00,C,Pagamento Pix | ***.168.016-** | dinh | DOC.: Pix,vinicius_transferencia
 b6335e9a2e382,25/09/2025,DÉB.CONV.PREFEITURA,51.05,C,DOC.: 5164032,impostos
 b5625d3b50977,25/09/2025,DB.TR.C.DIF.TIT.INT,79.60,C,FAV.: REDE CONSTRUMELLO LTDA | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 5229306,desconhecido

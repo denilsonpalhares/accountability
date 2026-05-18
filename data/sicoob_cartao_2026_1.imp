@@ -1,7 +1,6 @@
 id,date,description,value,type,details,counter_account,centro_custo
 a1c7e5f93bd482,12/08/2026,ANUIDADE VISA P,9.90,D,(3597) 05/12,banco,2026_01
 b6f2d1a84ce735,12/08/2026,DESC ANUIDADE USO VISA,9.90,C,,banco,2026_01
-c3e8f4a19db562,22/12/2026,PAGAMENTO DEBITO EM CONTA,696.79,D,,sicoob,2026_01
 d7a2c9f51be438,14/07/2026,BRITANIA ECO*BritV,56.61,C,06/10 JOINVILLE,casa,2026_01
 e9b1d4c73fa825,13/08/2026,HTM *LigaCryptoV,92.77,C,05/12 Rio de Janei,denilson_pessoal,2026_01
 f4c8a1d96be573,11/09/2026,MLP*Magalu CasaamV,83.89,C,05/10 COLATINA,denilson_pessoal,2026_01
