@@ -22,8 +22,8 @@ puts "Padrões encontrados: #{patterns.join(', ')}"
 all_entries = []
 processed_files = Set.new
 
-# Processa primeiro os arquivos .imp de data/imp/
-Dir.glob(File.join(imp_dir, '*.imp'), File::FNM_CASEFOLD).sort.each do |file_path|
+# Processa primeiro os arquivos .imp de data/imp/ (incluindo subpastas de ano)
+Dir.glob(File.join(imp_dir, '**', '*.imp'), File::FNM_CASEFOLD).sort.each do |file_path|
   next if processed_files.include?(file_path)
   
   puts "Processando arquivo: #{File.basename(file_path)}"
@@ -42,9 +42,9 @@ Dir.glob(File.join(imp_dir, '*.imp'), File::FNM_CASEFOLD).sort.each do |file_pat
   processed_files << file_path
 end
 
-# Depois processa os arquivos originais de data/raw/
+# Depois processa os arquivos originais de data/raw/ (incluindo subpastas de ano)
 patterns.each do |pattern|
-  Dir.glob(File.join(raw_dir, pattern), File::FNM_CASEFOLD).sort.each do |file_path|
+  Dir.glob(File.join(raw_dir, '**', pattern), File::FNM_CASEFOLD).sort.each do |file_path|
     next if processed_files.include?(file_path)
     next unless ['.csv', '.txt', '.pdf'].include?(File.extname(file_path).downcase)
     
@@ -88,11 +88,6 @@ if entity
   puts "Importação concluída!"
   puts "Lançamentos importados: #{import_result[:imported]}"
   puts "Lançamentos ignorados (já existiam): #{import_result[:skipped]}"
-  if import_result[:errors].any?
-    puts "Erros encontrados: #{import_result[:errors].size}"
-    puts import_result[:errors].first(10).join("\n")
-    puts "..." if import_result[:errors].size > 10
-  end
 else
   puts "Entidade 'Denilson' não encontrada. Importação ignorada."
 end

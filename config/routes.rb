@@ -15,6 +15,7 @@ Rails.application.routes.draw do
     collection do
       get :income_statement
       get :monthly_analysis
+      get :year_analysis
     end
     member do
       get :account_details

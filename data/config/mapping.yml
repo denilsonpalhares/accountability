@@ -27,6 +27,13 @@ mappings:
       positive_is: "DEBIT"
       negative_is: "CREDIT"
 
+  - pattern: "compras.imp"
+    account_alias: "pagamentos_pendentes"
+    description: "Compras com pagamento pendente"
+    rules:
+      positive_is: "CREDIT"
+      negative_is: "DEBIT"
+
 
   - pattern: "sicoob_cartao*"
     account_alias: "sicoob_cartao"
@@ -224,7 +231,7 @@ description_mappings:
   antonio_pedro_transferencia:
     - "ANTONIO PEDRO BATISTA"
 
-  gasolina:
+  combustivel:
     - "Auto Posto Trevo"
     - "54.601.357 0001-54"
     - "11.449.228 0001-80"
@@ -232,6 +239,9 @@ description_mappings:
   prosisco:
     - "16.868.770 0001-90"
     - "PROSISCO PROJETOS ENGENHARIA"
+
+  katara:
+    - "Pet Love*Clube"
 
   sicoob_cartao:
     - "DBAUTO VIS"

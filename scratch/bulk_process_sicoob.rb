@@ -10,7 +10,7 @@ puts "Iniciando processamento em lote na pasta: #{data_dir}"
 
 all_entries = []
 
-Dir.glob(File.join(data_dir, pattern)).sort.each do |file_path|
+Dir.glob(File.join(data_dir, '**', pattern)).sort.each do |file_path|
   next unless ['.csv'].include?(File.extname(file_path).downcase)
   
   puts "Processando arquivo: #{file_path}"
@@ -48,11 +48,6 @@ if entity
   puts "Importação concluída!"
   puts "Lançamentos importados: #{import_result[:imported]}"
   puts "Lançamentos ignorados (já existiam): #{import_result[:skipped]}"
-  if import_result[:errors].any?
-    puts "Erros encontrados: #{import_result[:errors].size}"
-    puts import_result[:errors].first(5).join("\n")
-    puts "..." if import_result[:errors].size > 5
-  end
 else
   puts "Entidade 'Denilson' não encontrada. Importação ignorada."
 end

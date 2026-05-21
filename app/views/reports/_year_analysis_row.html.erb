@@ -1,0 +1,70 @@
+<%
+  group        = account[:code].to_s[0]
+  row_class    = "row-group-#{group}"
+  row_class   += account[:is_analytic] ? ' analytic-row' : ' synthetic-row'
+  has_children = account[:children].any?
+  final_balance = account[:months][11][:closing_balance]
+  pid = local_assigns[:parent_id]
+%>
+
+<tr class="<%= row_class %>"
+    data-account-id="<%= account[:id] %>"
+    <%= "data-parent-id=\"#{pid}\"".html_safe if pid %>>
+  <td style="padding-left: <%= (level * 20) + 10 %>px;" class="sticky-col">
+    <% if level == 0 %>
+      <span class="group-badge group-badge-<%= group %>"><%= group %></span>
+    <% end %>
+    <% if has_children %>
+      <button class="toggle-btn" data-toggle-id="<%= account[:id] %>" title="Expandir/Recolher">▼</button>
+    <% else %>
+      <span class="toggle-spacer"></span>
+    <% end %>
+    <span class="account-code"><%= account[:code] %></span>
+    <% if account[:is_analytic] %>
+      <%= link_to account[:name], account_details_report_path(account[:id], year: year), class: "account-link" %>
+    <% else %>
+      <%= account[:name] %>
+    <% end %>
+  </td>
+
+  <td class="text-right col-year-open">
+    <% val = account[:year_opening] %>
+    <% if val != 0 %>
+      <span class="<%= val > 0 ? 'pos-val' : 'neg-val' %>">
+        <%= number_with_precision(val.abs / 100.0, precision: 2, separator: ",", delimiter: ".") %>
+      </span>
+    <% else %>
+      <span class="text-muted-custom">-</span>
+    <% end %>
+  </td>
+
+  <% account[:months].each do |m| %>
+    <td class="text-right" data-col="month-<%= m[:month] %>">
+      <% val = m[:net_movement] %>
+      <% if val != 0 %>
+        <% content = number_with_precision(val.abs / 100.0, precision: 2, separator: ",", delimiter: ".") %>
+        <% if account[:is_analytic] %>
+          <%= link_to content, account_details_report_path(account[:id], year: year, month: m[:month]), class: "#{val > 0 ? 'pos-val' : 'neg-val'} account-link" %>
+        <% else %>
+          <span class="<%= val > 0 ? 'pos-val' : 'neg-val' %>"><%= content %></span>
+        <% end %>
+      <% else %>
+        <span class="text-muted-custom">-</span>
+      <% end %>
+    </td>
+  <% end %>
+
+  <td class="text-right col-result">
+    <% if final_balance != 0 %>
+      <span class="<%= final_balance > 0 ? 'pos-val' : 'neg-val' %>">
+        <%= number_with_precision(final_balance.abs / 100.0, precision: 2, separator: ",", delimiter: ".") %>
+      </span>
+    <% else %>
+      <span class="text-muted-custom">-</span>
+    <% end %>
+  </td>
+</tr>
+
+<% account[:children].each do |child| %>
+  <%= render 'year_analysis_row', account: child, level: level + 1, year: year, parent_id: account[:id] %>
+<% end %>

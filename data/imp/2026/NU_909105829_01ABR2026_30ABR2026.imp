@@ -1,0 +1,16 @@
+id,date,description,value,type,details,counter_account
+4894d2dd9b409,04/04/2026,"Transferência enviada pelo Pix URBIA CATARATAS S/A - 46.984.425/0001-83 - 242,00",242.00,C,ITAÚ UNIBANCO S.A. (0341) Agência: 989 Conta: | 503-8,denilson_pessoal
+6a6315461d24e,06/04/2026,"Transferência recebida pelo Pix SIMPLIFICA ADMINISTRACAO DE ATIVOS DE 900,00",900.00,D,TERCEIROS LTDA - 35.783.474/0001-31 - NUVENDE | Agência: 1 Conta: 270333-5,salario_alfenas
+c251fd8d5deeb,07/04/2026,"Transferência enviada pelo Pix RECEITA FEDERAL - 00.394.460/0058-87 - BCO 90,18",90.18,C,DO BRASIL S.A. (0001) Agência: 1607 Conta: | 333666-2 imposto,impostos
+f4aa53765946f,08/04/2026,multa palio,234.78,C,,impostos
+f4aa53765946fa,08/04/2026,rawnet,99.90,C,,internet
+f4aa53765946fb,08/04/2026,Prefeitura Para de minas,788.19,C,,impostos
+22e85cfab1a6b,09/04/2026,"Transferência recebida pelo Pix FACILITA ADMINISTRACAO DE ATIVOS DE 900,00",900.00,D,TERCEIROS LTDA - 35.772.114/0001-34 - NUVENDE | Agência: 1 Conta: 271055-2,salario_lavras
+48cf618955485,13/04/2026,"Transferência recebida pelo Pix EDERSON RODRIGO DE SOUSA - •••.248.356-•• - 650,00",650.00,D,"BCO BRADESCO S.A. (0237) Agência: 1392 Conta: | 56734-5 | Transferência recebida pelo Pix Ederson Rodrigo De Sousa - •••.248.356-•• - COOP 650,00 | SICREDI INTEGRAÇÃO RS/MG Agência: 179 Conta: | 76112-7",salario_ouro_branco
+48cf618955485b,13/04/2026,"Transferência recebida pelo Pix EDERSON RODRIGO DE SOUSA - •••.248.356-•• - 650,00",650.00,D,"BCO BRADESCO S.A. (0237) Agência: 1392 Conta: | 56734-5 | Transferência recebida pelo Pix Ederson Rodrigo De Sousa - •••.248.356-•• - COOP 650,00 | SICREDI INTEGRAÇÃO RS/MG Agência: 179 Conta: | 76112-7",salario_ouro_branco2
+941c3c48efc7a,13/04/2026,"Pagamento de fatura 536,00",536.00,C,,nubank_cartao
+9d1c3c48efc7a,13/04/2026,"Pagamento de fatura 560,31",560.31,C,,sicoob_cartao
+9e1c3c48efc7a,13/04/2026,"Fillipe",560.00,C,,fillipe_transferencia
+9e1c3c48efc7b,13/04/2026,"Isabela",200.00,C,,ingles
+0044203c65878,22/04/2026,"Transferência enviada pelo Pix Jose Mauricio Santos Palhares ",250.00,C,"pgto suporte porta",casa
+c6757dcb30303,29/04/2026,"Transferência enviada pelo Pix ULISSES ANTONIO PACHECO - •••.537.946-•• - 53,86",53.86,C,Pathfinder,denilson_pessoal

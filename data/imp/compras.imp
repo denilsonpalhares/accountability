@@ -1,0 +1,87 @@
+id,date,description,value,type,details,counter_account
+30580262,16/09/2022,mouse G502,322.62,Kabum,eletro-eletronicos
+35470174,15/09/2023,ssd 960G, 284.12,Kabum,eletro-eletronicos
+42814161,17/01/2025,mini PC lenovo, 831.44,Kabum,pool
+43000979,03/02/2025,Smartphone Samsung S23,3119.90,Kabum->Thais,thais_transferencia
+132,29/12/2022,Campainha cigarra,39.99,ML,casa
+123,04/01/2023,Varal,134.95, ML 1/2,casa
+123b,04/01/2023,Varal,134.95,ML 2/2,casa
+453,11/03/2023,Cavalete filtro,31.26,ML,casa
+456a,15/03/2023,Numeros casa,44.99,ML,casa
+456b,15/03/2023,Numeros casa,44.99,ML,casa
+456c,15/03/2023,Caixa correios,78.90,ML,casa
+5435435a,06/04/2023,Kit roomba,31.75,ML 1/4,casa
+5435435b,06/04/2023,Kit roomba,31.75,ML 2/4,casa
+5435435c,06/04/2023,Kit roomba,31.75,ML 3/4,casa
+5435435d,06/04/2023,Kit roomba,31.75,ML 4/4,casa
+5465465a,06/04/2023,Tela aluminio,21.62,ML 1/3,casa
+5465465b,06/04/2023,Tela aluminio,21.62,ML 2/3,casa
+5465465c,06/04/2023,Tela aluminio,21.62,ML 3/3,casa
+543543a,23/11/2023, ralo inox,48.18,ML Pago por 3892,vinicius_transferencia
+543543b,23/11/2023, grade ralo ,77.98,ML Pago por 3892,vinicius_transferencia
+4535,19/02/2024, Manometro,98.98,ML,geraldo_maracuja
+4534a,21/02/2024,pingador,70.03,ML, geraldo_maracuja
+5435,15/03/2024,reparo descarga,129.99,ML pago pro 3892,casa,vinicius_transferencia
+5435345,21/03/2024,perfurador de solo,1125,ML,geraldo_maracuja
+6546435,01/04/2024,varal, 102.63, ML 1/3,casa
+6546435b,01/04/2024,varal, 102.63, ML 1/3,casa
+6546435c,01/04/2024,varal, 102.63, ML 1/3,casa
+543534a,01/04/2024,sementeira,22.36,ML 1,roca
+543534b,01/04/2024,sementeira,22.36,ML 2,roca
+543534c,01/04/2024,sementeira,22.36,ML 3,roca
+543534d,01/04/2024,sementeira,22.36,ML 4,roca
+543534e,01/04/2024,sementeira,22.36,ML 5,roca
+534534a,03/04/2024,mascara facial ,104.10,ML,geraldo_maracuja
+45645,10/04/2024, semente milheto,135.00,ML,geraldo_maracuja
+54435,11/04/2024, adubo, 117.00,ML,roca
+4534534,14/04/2024, mangueira santemo,139.90,ML,roca
+423423,19/04/2024, loja estufa, 64.76,roca
+534534b,19/04/2024,termometro,15.89,,roca
+43543543,01/05/2024,bomba mata formiga,115.52,,roca
+545435,07/04/2024,carretinha tratorito, 338.85, ML 1/10, roca
+545435,07/04/2024,carretinha tratorito, 338.85, ML 2/10, roca
+545435,07/04/2024,carretinha tratorito, 338.85, ML 3/10, roca
+545435,07/04/2024,carretinha tratorito, 338.85, ML 4/10, roca
+545435,07/04/2024,carretinha tratorito, 338.85, ML 5/10, roca
+545435,07/04/2024,carretinha tratorito, 338.85, ML 6/10, roca
+545435,07/04/2024,carretinha tratorito, 338.85, ML 7/10, roca
+545435,07/04/2024,carretinha tratorito, 338.85, ML 8/10, roca
+545435,07/04/2024,carretinha tratorito, 338.85, ML 9/10, roca
+545435,07/04/2024,carretinha tratorito, 338.85, ML 10/10, roca
+645654,13/05/2024,arado,248.48,,roca
+42432,15/05/2024,arame estufa,229.38,roca
+5543543,15/05/2024, gotejador, 89.980, ML 1/10, geraldo_maracuja
+5543543,15/05/2024, gotejador, 89.980, ML 2/10, geraldo_maracuja
+5543543,15/05/2024, gotejador, 89.980, ML 3/10, geraldo_maracuja
+5543543,15/05/2024, gotejador, 89.980, ML 4/10, geraldo_maracuja
+5543543,15/05/2024, gotejador, 89.980, ML 5/10, geraldo_maracuja
+5543543,15/05/2024, gotejador, 89.980, ML 6/10, geraldo_maracuja
+5543543,15/05/2024, gotejador, 89.980, ML 7/10, geraldo_maracuja
+5543543,15/05/2024, gotejador, 89.980, ML 8/10, geraldo_maracuja
+5543543,15/05/2024, gotejador, 89.980, ML 9/10, geraldo_maracuja
+5543543,15/05/2024, gotejador, 89.980, ML 10/10, geraldo_maracuja
+534543a,16/04/2024,mangueira preta, 198.37,ML, geraldo_maracuja
+4234553,22/05/2024,sementeira, 75.04,,roca
+343242,19/06/2024,motor lixadeira,429.86,ML,casa
+534534c,6/6/2024, microaspersor,115.90,,roca
+34424,18/08/2024, plantadeira,388.00,,roca
+534543b,18/08/2024,adubadeira, 416.50,,roca
+543543c,7/9/2024,pulverizador,951.56,,roca
+4324,05/09/2024, bandeijas, 74.25,,roca
+5543,29/09/2024,cola geraldo,199.84,,geraldo_maracuja
+543543d,20/10/2024, cola geraldo,115.90,,geraldo_maracuja
+543543e,20/10/2024, cola geraldo,115.90,,geraldo_maracuja
+543543f,18/11/2024, prolynk,199.50,,geraldo_maracuja
+43543,16/11/2024,termometro,24.81,,roca
+423432,26/11/2024,mulching,123.64,,roca
+54354433,19/12/2024, prolynk,386.40,,geraldo_maracuja
+54354353,14/01/2025, prolynk,399,,geraldo_maracuja
+43242,19/01/2025,chaveador kvm,738.00,,eltro-eletronicos
+766876,13/02/2025,seladora vacuo,801.09,,eltro-eletronicos
+4534b,30/03/2025, panificadora, 524.00,,eltro-eletronicos
+4214/11/2025,celular denilson,789.00,,denilson_pessoal
+432423,26/11/2025, lixadeira, 399.90, ML 3892 pagou,vinicius_transferencia
+45435,15/01/2026, kit eletronica, 287.30,,denilson_pessoal
+42234,24/04/2026, chapinha meire, 295.41,,denilson_pessoal
+
+

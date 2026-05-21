@@ -1,0 +1,325 @@
+<%
+  month_abbr   = %w[Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez]
+  current_month = (@year == Date.today.year) ? Date.today.month : nil
+%>
+
+<div class="container-fluid premium-report mt-4">
+  <div class="card shadow-lg border-0">
+    <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center py-3">
+      <div>
+        <h1 class="h3 mb-0">Análise Anual Detalhada</h1>
+        <div class="d-flex align-items-center mt-2">
+          <span class="opacity-75 me-3" style="margin-right: 15px;"><%= @entity.name %> |</span>
+          <div class="btn-group btn-group-sm me-3" role="group" style="margin-right: 15px;">
+            <% @available_years.each do |y| %>
+              <%= link_to y, year_analysis_reports_path(year: y, filter: @filter),
+                    class: "btn #{y == @year ? 'btn-light text-dark fw-bold btn-year-active' : 'btn-outline-light'}" %>
+            <% end %>
+          </div>
+
+          <div class="btn-group btn-group-sm" role="group">
+            <%= link_to "Somente Movimentadas", year_analysis_reports_path(year: @year, filter: 'moved'),   class: "btn #{@filter == 'moved'   ? 'btn-primary' : 'btn-outline-light'}" %>
+            <%= link_to "Com Saldo",            year_analysis_reports_path(year: @year, filter: 'balance'), class: "btn #{@filter == 'balance' ? 'btn-primary' : 'btn-outline-light'}" %>
+            <%= link_to "Todas as Contas",      year_analysis_reports_path(year: @year, filter: 'all'),     class: "btn #{@filter == 'all'     ? 'btn-primary' : 'btn-outline-light'}" %>
+          </div>
+
+          <div class="btn-group btn-group-sm ms-2" role="group" style="margin-left: 10px;">
+            <button id="btn-expand-all"  class="btn btn-outline-light btn-sm">▼ Expandir tudo</button>
+            <button id="btn-collapse-all" class="btn btn-outline-light btn-sm">▶ Recolher tudo</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-body year-card-body">
+      <div class="table-scroll-card">
+        <div class="table-responsive">
+        <table class="table table-sm table-hover mb-0 year-table">
+          <thead class="month-header-row text-white">
+            <tr>
+              <th class="sticky-col">Conta</th>
+              <th class="text-right col-year-open">Saldo Ant.</th>
+              <% month_abbr.each_with_index do |abbr, i| %>
+                <th class="text-right col-month <%= 'current-month-col' if current_month == i + 1 %>" data-col="month-<%= i + 1 %>"><%= abbr %></th>
+              <% end %>
+              <th class="text-right col-result">Saldo Final</th>
+            </tr>
+          </thead>
+          <tbody>
+            <% @report[:accounts].each do |account| %>
+              <%= render 'year_analysis_row', account: account, level: 0, year: @year %>
+            <% end %>
+          </tbody>
+        </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+  .premium-report {
+    font-family: 'Inter', sans-serif;
+    color: #1a1a1a;
+  }
+
+  .year-card-body {
+    background-color: #d0d4da;
+    padding: 20px;
+  }
+
+  .table-scroll-card {
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    overflow: hidden;
+    width: 100%;
+  }
+
+  .table-scroll-card .table-responsive { width: 100%; }
+  .year-table { width: 100%; }
+
+  .month-header-row {
+    background-color: #343a40;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .year-table thead tr {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+
+  .year-table thead th {
+    background-color: #343a40;
+  }
+
+  .year-table td, .year-table th {
+    vertical-align: middle;
+    border-color: #f1f3f5;
+    padding: 8px 6px;
+    white-space: nowrap;
+  }
+
+  .year-table td.text-right, .year-table th.text-right { text-align: right; }
+
+  .col-hovered { background-color: rgba(100, 149, 237, 0.12) !important; }
+
+  .current-month-col {
+    border-left:  2px solid rgba(40, 167, 69, 0.6) !important;
+    border-right: 2px solid rgba(40, 167, 69, 0.6) !important;
+    background-color: rgba(40, 167, 69, 0.04) !important;
+  }
+  thead .current-month-col {
+    border-top: 2px solid rgba(40, 167, 69, 0.6) !important;
+    color: #2f9e44;
+  }
+
+  .toggle-btn {
+    background: none;
+    border: none;
+    padding: 0 4px 0 0;
+    font-size: 0.6rem;
+    cursor: pointer;
+    color: #868e96;
+    line-height: 1;
+    vertical-align: middle;
+    transition: transform 0.15s;
+  }
+  .toggle-btn:hover { color: #343a40; }
+  .toggle-btn.collapsed { transform: rotate(-90deg); }
+  .toggle-spacer { display: inline-block; width: 14px; }
+
+  .col-month    { min-width: 72px; font-size: 0.7rem; }
+  .col-year-open { min-width: 58px; font-size: 0.65rem; color: #868e96; }
+  .col-result   { min-width: 58px; font-size: 0.65rem; }
+
+  .synthetic-row { font-weight: 600; background-color: #f8f9fa; }
+  .analytic-row  { font-size: 0.85rem; }
+
+  .account-code {
+    color: #adb5bd;
+    font-size: 0.75rem;
+    margin-right: 4px;
+  }
+
+  .row-sicoob {
+    border-left: 5px solid #003641;
+    background-color: rgba(0, 54, 65, 0.03) !important;
+  }
+  .row-sicoob:hover { background-color: rgba(0, 54, 65, 0.08) !important; }
+
+  .row-nubank {
+    border-left: 5px solid #820AD1;
+    background-color: rgba(130, 10, 209, 0.03) !important;
+  }
+  .row-nubank:hover { background-color: rgba(130, 10, 209, 0.08) !important; }
+
+  .badge-sicoob { background-color: #003641; color: #C5D400; padding: 5px 10px; }
+  .badge-nubank { background-color: #820AD1; color: white; padding: 5px 10px; }
+
+  .sticky-col {
+    position: sticky;
+    left: 0;
+    background-color: inherit;
+    z-index: 10;
+    min-width: 200px;
+    max-width: 260px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.05);
+  }
+
+  .account-link {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px dashed transparent;
+    transition: all 0.2s;
+  }
+  .account-link:hover {
+    color: #007bff;
+    border-bottom-color: #007bff;
+  }
+
+  .table-responsive { max-height: 80vh; overflow-y: auto; }
+
+  .pos-val { color: #2b8a3e; }
+  .neg-val { color: #c92a2a; }
+  .text-muted-custom { color: #dee2e6; }
+
+  .col-result { background-color: rgba(0,0,0,0.03); font-weight: 600; }
+
+  /* Group colors — border left + subtle background tint */
+  .row-group-1 { border-left: 4px solid #1971c2; }
+  .row-group-1.synthetic-row { background-color: rgba(25, 113, 194, 0.05) !important; }
+  .row-group-1.group-hovered { background-color: rgba(25, 113, 194, 0.10) !important; }
+
+  .row-group-2 { border-left: 4px solid #e67700; }
+  .row-group-2.synthetic-row { background-color: rgba(230, 119, 0, 0.05) !important; }
+  .row-group-2.group-hovered { background-color: rgba(230, 119, 0, 0.10) !important; }
+
+  .row-group-3 { border-left: 4px solid #2f9e44; }
+  .row-group-3.synthetic-row { background-color: rgba(47, 158, 68, 0.05) !important; }
+  .row-group-3.group-hovered { background-color: rgba(47, 158, 68, 0.10) !important; }
+
+  .row-group-4 { border-left: 4px solid #c92a2a; }
+  .row-group-4.synthetic-row { background-color: rgba(201, 42, 42, 0.05) !important; }
+  .row-group-4.group-hovered { background-color: rgba(201, 42, 42, 0.10) !important; }
+
+  /* Badge shown only on root-level (level 0) rows */
+  .group-badge {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    line-height: 18px;
+    text-align: center;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #fff;
+    margin-right: 6px;
+    vertical-align: middle;
+  }
+  .group-badge-1 { background-color: #1971c2; }
+  .group-badge-2 { background-color: #e67700; }
+  .group-badge-3 { background-color: #2f9e44; }
+  .group-badge-4 { background-color: #c92a2a; }
+
+  .btn-year-active {
+    font-size: 1rem;
+    padding: 4px 12px;
+    box-shadow: 0 0 0 2px #adb5bd;
+  }
+</style>
+
+<script>
+  (function () {
+    // Expand / collapse
+    function hideDescendants(accountId) {
+      document.querySelectorAll("[data-parent-id='" + accountId + "']").forEach(function (row) {
+        row.style.display = "none";
+        const btn = row.querySelector(".toggle-btn");
+        if (btn) btn.classList.add("collapsed");
+        hideDescendants(row.dataset.accountId);
+      });
+    }
+
+    function showChildren(accountId) {
+      document.querySelectorAll("[data-parent-id='" + accountId + "']").forEach(function (row) {
+        row.style.display = "";
+        const btn = row.querySelector(".toggle-btn");
+        if (btn && !btn.classList.contains("collapsed")) {
+          showChildren(row.dataset.accountId);
+        }
+      });
+    }
+
+    document.querySelectorAll("td.sticky-col").forEach(function (td) {
+      const btn = td.querySelector(".toggle-btn");
+      if (!btn) return;
+      td.style.cursor = "pointer";
+      td.addEventListener("click", function () {
+        const id = btn.dataset.toggleId;
+        if (btn.classList.contains("collapsed")) {
+          btn.classList.remove("collapsed");
+          showChildren(id);
+        } else {
+          btn.classList.add("collapsed");
+          hideDescendants(id);
+        }
+      });
+    });
+
+    // Current month column border
+    const currentTh = document.querySelector("th.current-month-col");
+    if (currentTh) {
+      document.querySelectorAll("td[data-col='" + currentTh.dataset.col + "']").forEach(function (td) {
+        td.classList.add("current-month-col");
+      });
+    }
+
+    // Expand all / Collapse all
+    document.getElementById("btn-expand-all").addEventListener("click", function () {
+      document.querySelectorAll(".toggle-btn").forEach(function (btn) {
+        btn.classList.remove("collapsed");
+      });
+      document.querySelectorAll("[data-parent-id]").forEach(function (row) {
+        row.style.display = "";
+      });
+    });
+
+    document.getElementById("btn-collapse-all").addEventListener("click", function () {
+      document.querySelectorAll("[data-parent-id]").forEach(function (row) {
+        row.style.display = "none";
+      });
+      document.querySelectorAll(".toggle-btn").forEach(function (btn) {
+        btn.classList.add("collapsed");
+      });
+    });
+
+    // Group region hover
+    document.querySelectorAll("tr[class*='row-group-']").forEach(function (row) {
+      const group = Array.from(row.classList).find(c => c.startsWith("row-group-"));
+      if (!group) return;
+      row.addEventListener("mouseenter", function () {
+        document.querySelectorAll("." + group).forEach(r => r.classList.add("group-hovered"));
+      });
+      row.addEventListener("mouseleave", function () {
+        document.querySelectorAll("." + group).forEach(r => r.classList.remove("group-hovered"));
+      });
+    });
+
+    // Column hover
+    document.querySelectorAll("[data-col]").forEach(function (cell) {
+      const col = cell.dataset.col;
+      cell.addEventListener("mouseenter", function () {
+        document.querySelectorAll("[data-col='" + col + "']").forEach(c => c.classList.add("col-hovered"));
+      });
+      cell.addEventListener("mouseleave", function () {
+        document.querySelectorAll("[data-col='" + col + "']").forEach(c => c.classList.remove("col-hovered"));
+      });
+    });
+  })();
+</script>

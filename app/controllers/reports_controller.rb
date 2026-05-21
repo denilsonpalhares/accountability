@@ -69,6 +69,18 @@ class ReportsController < ApplicationController
       }
     end
   end
+  def year_analysis
+    @entity = Entity.find_by(name: 'Denilson')
+    @year = params[:year] ? params[:year].to_i : Date.today.year
+    @filter = params[:filter] || 'moved'
+    @available_years = JournalEntry.where(entity: @entity)
+                                   .distinct
+                                   .pluck(Arel.sql("EXTRACT(YEAR FROM date)::int"))
+                                   .sort
+
+    @report = YearAnalysisService.new(@entity, year: @year, filter: @filter).generate
+  end
+
   def monthly_analysis
     @entity = Entity.find_by(name: 'Denilson')
     @year = params[:year] ? params[:year].to_i : Date.today.year

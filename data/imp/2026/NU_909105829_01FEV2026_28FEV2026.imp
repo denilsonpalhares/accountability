@@ -1,0 +1,12 @@
+id,date,description,value,type,details,counter_account
+213ce1b6c3509,06/02/2026,"Transferência recebida pelo Pix FACILITATES CARD - 35.772.114/0001-34 - 900,00",900.00,D,NUVENDE Agência: 1 Conta: 271055-2,salario_alfenas
+2e49f373ae2a7,09/02/2026,"Transferência recebida pelo Pix FACILITA ADMINISTRACAO DE ATIVOS DE 900,00",900.00,D,TERCEIROS LTDA - 35.772.114/0001-34 - NUVENDE | Agência: 1 Conta: 271055-2,salario_lavras
+fed122db9b980,09/02/2026,"Pagamento de fatura 297,04",297.04,C,"cartao nubank",nubank_cartao
+ad00a469d5695,09/02/2026,"m4 ",30.00,C,Celular,celular
+ad40a469d5695,09/02/2026,"Avant ",50.00,C,Gasolina,combustivel
+a45469d5695,09/02/2026,"Unimed ",1031.10,C,Marcelo,unimed
+ad44a469d5695,12/02/2026,"Cleonar ",22.00,C,Gasolina,denilson_pessoal
+d63b6045d56f8,14/02/2026,"Compra no débito SUPERMERCADO PARAMINEN 91,08",91.08,C,"Compra no débito SORVETES JASMO 95,00",compras
+d63b6045d56f8b,14/02/2026,"Jasmo",95.00,C,"Compra no débito SORVETES JASMO 95,00",sff
+542a5b6f4c89d,19/02/2026,"Transferência enviada pelo Pix BR SUPER - 05.804.309/0001-58 - BCO 112,42",112.42,C,SANTANDER (BRASIL) S.A. (0033) Agência: 3884 | Conta: 13007872-5,internet
+e9ed7ff3c6542,23/02/2026,"Transferência enviada pelo Pix COINBASE BRASIL LTDA - 22.268.814/0001-44 - 70,00",70.00,C,BANCO BTG PACTUAL S.A. (0208) Agência: 1 | Conta: 835141-6,coinbase

@@ -1,0 +1,8 @@
+id,date,description,value,type,details,counter_account
+a10e07ae62c1a,06/04/2026,DÉB.CNV.EN.ELET.GAS,136.54,C,DOC.: CEMIG DIST,energia
+de69e3243b0a8,06/04/2026,PIX.EMIT.OUT IF-MSM,30.00,C,Pagamento Pix | ***.447.126-** | DOC.: Pix celular meire,celular
+f2982c3cfc06a,06/04/2026,DÉB.SAQUE INTERCRED,2000.00,C,DOC.: 4343,caixa_geral
+59c9e09dd44d7,08/04/2026,PIX EMIT.OUTRA IF,300.00,C,Pagamento Pix | ***.180.408-** | Tio danilo  aeroporto denilson | DOC.: Pix,denilson_pessoal
+2ca3c331e83f1,09/04/2026,PIX EMIT.OUTRA IF,1279.70,C,Pagamento Pix | ***.483.396-** | DOC.: Pix,unimed
+f1adbc7e25bd9,15/04/2026,DÉB.CONV.SANEAMENTO,602.06,C,DOC.: AGUAS PARA,agua
+dd8086f3add55,22/04/2026,DÉB.CONV.DEM.EMPRES,560.31,C,DOC.: DBAUTO VIS,sicoob_cartao

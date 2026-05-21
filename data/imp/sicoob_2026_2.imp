@@ -1,9 +1,0 @@
-id,date,description,value,type,details,counter_account
-e04b653b7f875,02/02/2026,DEB.EMI.TED MSM.TIT,5040.50,C,FILLIPE PEREIRA PALHARES | DOC.: 5755446,fillipe_transferencia
-c8917e270eacc,02/02/2026,PIX.EMIT.OUT IF-MSM,1897.00,C,Pagamento Pix | ***.447.126-** | pgto emp geraldo | DOC.: Pix,desconhecido
-28f051a593943,06/02/2026,DÉB.CNV.EN.ELET.GAS,140.55,C,DOC.: CEMIG DIST,energia
-3000c323e67ae,18/02/2026,PIX EMIT.OUTRA IF,21.50,C,Pagamento Pix | ***.537.946-** | starf 2ed | DOC.: Pix,denilson_pessoal
-3d7538b371b36,18/02/2026,DÉB.CONV.SANEAMENTO,662.35,C,DOC.: AGUAS PARA,agua
-ff03454a472ea,20/02/2026,PIX EMIT.OUTRA IF,1131.33,C,Pagamento Pix | ***.327.986-** | DOC.: Pix,desconhecido
-37d19bbac6d82,23/02/2026,DÉB.TIT.COMPE.EFETI,499.87,C,DOC.: 5844649,desconhecido
-d62f3bca8bd62,23/02/2026,DÉB.CONV.DEM.EMPRES,610.30,C,DOC.: DBAUTO VIS,sicoob_cartao,2026_02

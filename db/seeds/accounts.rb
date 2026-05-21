@@ -18,21 +18,23 @@ accounts_tree = {
       }},
       "1.1.2" => { name: "INVESTIMENTOS", type: "ASSET", nature: "DEBIT", analytic: false, alias: "investimentos", children: {
         "1.1.2.1" => { name: "POOL", type: "ASSET", nature: "DEBIT", analytic: true, alias: "pool" },
-        "1.1.2.2" => { name: "GERALDO", type: "ASSET", nature: "DEBIT", analytic: false, alias: "", children: {
-          "1.1.2.2.1" => { name: "CAMINHONETE", type: "ASSET", nature: "DEBIT", analytic: true, alias: "geraldo_maracuja" },
-          "1.1.2.2.2" => { name: "APARTAMENTO", type: "ASSET", nature: "DEBIT", analytic: true, alias: "apartamento_geraldo" },
-          "1.1.2.2.3" => { name: "MARACUJA", type: "ASSET", nature: "DEBIT", analytic: true, alias: "geraldo_maracuja" }
+        "1.1.2.2" => { name: "ROÇA", type: "ASSET", nature: "DEBIT", analytic: true, alias: "roca" },
+        "1.1.2.3" => { name: "GERALDO", type: "ASSET", nature: "DEBIT", analytic: false, alias: "", children: {
+          "1.1.2.3.1" => { name: "CAMINHONETE", type: "ASSET", nature: "DEBIT", analytic: true, alias: "geraldo_caminhonete" },
+          "1.1.2.3.2" => { name: "APARTAMENTO", type: "ASSET", nature: "DEBIT", analytic: true, alias: "geraldo_apartamento" },
+          "1.1.2.3.3" => { name: "MARACUJA", type: "ASSET", nature: "DEBIT", analytic: true, alias: "geraldo_maracuja" }
         }},
-        "1.1.2.3" => { name: "COINBASE", type: "ASSET", nature: "DEBIT", analytic: true, alias: "coinbase" },
-        "1.1.2.4" => { name: "RDC", type: "ASSET", nature: "DEBIT", analytic: true, alias: "rdc" }
+        "1.1.2.4" => { name: "COINBASE", type: "ASSET", nature: "DEBIT", analytic: true, alias: "coinbase" },
+        "1.1.2.5" => { name: "RDC", type: "ASSET", nature: "DEBIT", analytic: true, alias: "rdc" },
+        "1.1.2.6" => { name: "EMPRESTIMO CONSORCIO", type: "ASSET", nature: "DEBIT", analytic: true, alias: "emp_consorcio" },
         
       }}
     }},
     "1.2" => { name: "INDISPONIVEL", type: "ASSET", nature: "DEBIT", analytic: false, alias: "indisponivel", children: {
-      "1.2.1" => { name: "ELETROELETRONICOS", type: "ASSET", nature: "DEBIT", analytic: true, alias: "eletro-eletronicos" },
-      "1.2.2" => { name: "VEICULOS", type: "ASSET", nature: "DEBIT", analytic: false, alias: "veiculos", children: {
-        "1.2.2.1" => { name: "HONDA GYZ", type: "ASSET", nature: "DEBIT", analytic: true, alias: "honda_gyz" },
-        "1.2.2.2" => { name: "PALIO HBU", type: "ASSET", nature: "DEBIT", analytic: true, alias: "palio_hbu" },
+      "1.2.2" => { name: "ELETROELETRONICOS", type: "ASSET", nature: "DEBIT", analytic: true, alias: "eletro-eletronicos" },
+      "1.2.3" => { name: "VEICULOS", type: "ASSET", nature: "DEBIT", analytic: false, alias: "veiculos", children: {
+        "1.2.3.1" => { name: "HONDA GYZ", type: "ASSET", nature: "DEBIT", analytic: true, alias: "honda_gyz" },
+        "1.2.3.2" => { name: "PALIO HBU", type: "ASSET", nature: "DEBIT", analytic: true, alias: "palio_hbu" },
       }}
     }}
   }},
@@ -50,6 +52,9 @@ accounts_tree = {
       "2.2.4" => { name: "GERALDO MARIANO", type: "LIABILITY", nature: "CREDIT", analytic: true, alias: "geraldo_transferencia" },
       "2.2.5" => { name: "HUBS DE PAGAMENTO", type: "LIABILITY", nature: "CREDIT", analytic: true, alias: "hubs_pagamentos_transferencia" }
 
+    }},
+    "2.3" => { name: "CONTAS A PAGAR", type: "LIABILITY", nature: "CREDIT", analytic: false, alias: "familiares", children: {
+      "2.3.1" => { name: "PAGAMENTOS ", type: "LIABILITY", nature: "CREDIT", analytic: true, alias: "pagamentos_pendentes" },
     }}
   }},
   "3" => { name: "RECEITAS", type: "REVENUE", nature: "CREDIT", analytic: false, alias: "receitas", children: {
@@ -104,6 +109,7 @@ accounts_tree = {
     "4.22" => { name: "Reserva Geral", type: "EXPENSE", nature: "DEBIT", analytic: true, alias: "reserva_geral" },
     "4.23" => { name: "Aikido", type: "EXPENSE", nature: "DEBIT", analytic: true, alias: "aikido" },
     "4.24" => { name: "Desconhecido", type: "EXPENSE", nature: "DEBIT", analytic: true, alias: "desconhecido" },
+    "4.25" => { name: "ACBR", type: "EXPENSE", nature: "DEBIT", analytic: true, alias: "acbr" },
 
     
     

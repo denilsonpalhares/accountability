@@ -13,7 +13,7 @@ end
 
 puts "Processando arquivos .csv e .pdf de #{raw_dir}"
 
-raw_files = Dir.glob(File.join(raw_dir, '*.{csv,pdf}'), File::FNM_CASEFOLD).sort
+raw_files = Dir.glob(File.join(raw_dir, '**', '*.{csv,pdf}'), File::FNM_CASEFOLD).sort
 
 if raw_files.empty?
   puts "Nenhum arquivo .csv ou .pdf encontrado em #{raw_dir}"
@@ -31,7 +31,10 @@ raw_files.each do |file_path|
   ext = File.extname(file_path).downcase
   basename = File.basename(file_path)
   output_filename = "#{File.basename(file_path, ext)}.imp"
-  output_path = File.join(imp_dir, output_filename)
+  year = basename.match(/20\d\d/)&.to_s
+  year_dir = year ? File.join(imp_dir, year) : imp_dir
+  FileUtils.mkdir_p(year_dir)
+  output_path = File.join(year_dir, output_filename)
 
   puts "Processando arquivo: #{basename}"
 

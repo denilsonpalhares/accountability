@@ -1,0 +1,19 @@
+id,date,description,value,type,details,counter_account
+0423009202604,01/02/2026,"Salario Itauna",90000,D,,salario_itauna
+31220222026,01/02/2026,"Salario NOVA SERRANA",90000,D,,salario_nova_serrana
+31220232026,01/02/2026,"Salario LAFAIETE",90000,D,,salario_lafaiete
+31220242026,01/02/2026,"Salario MARIANA",90000,D,,salario_mariana
+31220262026,01/02/2026,"Salario CONGONHAS",90000,D,,salario_congonhas
+31220272026,01/02/2026,"Salario LAFEIETE2",90000,D,,salario_lafaiete2
+31220282026,01/02/2026,"Salario BETIM",90000,D,,salario_betim
+31220292026,01/02/2026,"Salario PARA DE MINAS",90000,D,,salario_para_de_minas
+0001202602,01/02/2026,"Compras",80000,C,,compras
+0002202602,01/02/2026,"Carne",40000,C,,carne
+0003202602,01/02/2026,"Pão",20000,C,,pao
+0004202602,01/02/2026,"Farmácia",10000,C,,farmacia
+0005202602,01/02/2026,"Katara",20000,C,,katara
+0006202602,01/02/2026,"Reserva Geral",10000,C,,reserva_geral
+0007202602,01/02/2026,"Aikido",30000,C,,aikido
+0008202602,01/02/2026,"Combustível",10000,C,,combustivel
+0009202602,01/02/2026,"Sexta Feliz",40000,C,,sff
+4564542602,12/02/2026,"Isabela ??",20000,C,Ingles Denison e Thais achamos que foi em $,ingles
