@@ -1,0 +1,247 @@
+id,date,account,counter_account,value,type,description,details
+456,20/05/2026,ctps11,ricov,1.35,D,Rendimento CPTS S/15
+457,15/05/2026,xplg11,ricov,3.28,D,Rendimento xplg11 S/4
+458,15/05/2026,visc11,ricov,11.76,D,Rendimento visc11 S/14
+459,15/05/2026,knri11,ricov,49.50,D,Rendimento knri11 S/45
+460,30/04/2026,ricov,aupo11,1472.52,C,Operacoes em bolsa NOTA 135170781,quant:14
+461,30/04/2026,ricov,roxo34,608.68,C,Operacoes em bolsa NOTA 135084724,quant:50
+462,29/04/2026,vinicius_transferencia,ricov,747.02,D,TED recebido BCO 260, pelo pgto boletos
+463,29/04/2026,vinicius_transferencia,ricov,747.02,D,TED recebido BCO 260, fez dobrado
+464,28/04/2026,vinicius_transferencia,ricov,550.00,D,TED recebido BCO 756, pelo $ dos ovos
+465,20/04/2026,ctps11,ricov,1.35,D,Rendimento CPTS S/15
+466,15/04/2026,xplg11,ricov,3.28,D,Rendimento xplg11 S/4
+467,15/04/2026,visc11,ricov,11.76,D,Rendimento visc11 S/14
+468,15/04/2026,knri11,ricov,49.50,D,Rendimento knri11 S/45
+469,30/03/2026,ricov,td_ipca32,661.29,C,Compra Tesouro Direto
+470,19/03/2026,ricov,knri11,7424.22,C,Operacoes em bolsa NOTA 132372261,quant:45
+471,18/03/2026,ctps11,ricov,1.35,D,Rendimento CPTS S/15
+472,16/03/2026,thais_transferencia,ricov,465.55,D,TED recebido BCO 260,Parte Thais Apto Geraldo
+472b,16/03/2026,geraldo_apartamento,ricov,7252.09,D,TED recebido BCO 260
+473,13/03/2026,xplg11,ricov,3.28,D,Rendimento xplg11 S/4
+474,13/03/2026,visc11,ricov,11.76,D,Rendimento visc11 S/14
+475,20/02/2026,ctps11,ricov,1.35,D,Rendimento CPTS S/15
+476,13/02/2026,xplg11,ricov,3.28,D,Rendimento xplg11 S/4
+477,13/02/2026,visc11,ricov,11.76,D,Rendimento visc11 S/14
+478,20/01/2026,ctps11,ricov,1.35,D,Rendimento CPTS S/15
+479,15/01/2026,xplg11,ricov,3.28,D,Rendimento xplg11 S/4
+480,15/01/2026,visc11,ricov,11.34,D,Rendimento visc11 S/14
+481,17/12/2025,ctps11,ricov,1.35,D,Rendimento CPTS S/15
+482,12/12/2025,xplg11,ricov,3.28,D,Rendimento xplg11 S/4
+483,12/12/2025,visc11,ricov,11.34,D,Rendimento visc11 S/14
+484,19/11/2025,ctps11,ricov,1.35,D,Rendimento CPTS S/15
+485,14/11/2025,xplg11,ricov,3.28,D,Rendimento xplg11 S/4
+486,14/11/2025,visc11,ricov,11.34,D,Rendimento visc11 S/14
+487,17/10/2025,ctps11,ricov,1.35,D,Rendimento CPTS S/15
+488,14/10/2025,xplg11,ricov,3.28,D,Rendimento xplg11 S/4
+489,14/10/2025,visc11,ricov,11.34,D,Rendimento visc11 S/14
+490,17/09/2025,ctps11,ricov,1.27,D,Rendimento CPTS S/15
+491,12/09/2025,xplg11,ricov,3.28,D,Rendimento xplg11 S/4
+492,12/09/2025,visc11,ricov,11.34,D,Rendimento visc11 S/14
+493,19/08/2025,ctps11,ricov,1.29,D,Rendimento CPTS S/15
+494,14/08/2025,xplg11,ricov,3.28,D,Rendimento xplg11 S/4
+495,14/08/2025,visc11,ricov,11.34,D,Rendimento visc11 S/14
+496,17/07/2025,ctps11,ricov,1.32,D,Rendimento CPTS S/15
+497,14/07/2025,xplg11,ricov,3.28,D,Rendimento xplg11 S/4
+498,14/07/2025,visc11,ricov,11.34,D,Rendimento visc11 S/14
+499,18/06/2025,ctps11,ricov,1.30,D,Rendimento CPTS S/15
+500,13/06/2025,xplg11,ricov,3.28,D,Rendimento xplg11 S/4
+501,13/06/2025,visc11,ricov,11.20,D,Rendimento visc11 S/14
+502,20/05/2025,ctps11,ricov,1.27,D,Rendimento CPTS S/15
+503,15/05/2025,xplg11,ricov,3.28,D,Rendimento xplg11 S/4
+504,15/05/2025,visc11,ricov,11.20,D,Rendimento visc11 S/14
+505,15/05/2025,tvri11,ricov,194.67,D,Rendimento tvri11 S/189
+506,15/05/2025,hgbs11,ricov,17.60,D,Rendimento HGBS S/11
+507,08/05/2025,bith,ricov,1.67,C,Taxa intermediacao doador BITH11
+508,08/05/2025,bith,ricov,3.32,D,Ref Taxa Remuneracao BTC BITH
+509,08/05/2025,bith,ricov,0.74,C,IRRF BTC BITH
+510,06/05/2025,ricov,vinicius_transferencia,19440.00,C,TED retirada BCO 260
+511,06/05/2025,tvri11,ricov,16615.71,D,Operacoes em bolsa NOTA 110684376,quant:-189
+511n,06/05/2025,hgbs11,ricov,2162.82,D,Operacoes em bolsa NOTA 110684376,quant:-11
+512,28/04/2025,bith,ricov,1.53,C,Taxa intermediacao doador BITH11
+513,28/04/2025,bith,ricov,0.68,C,IRRF BTC BITH
+514,28/04/2025,bith,ricov,3.03,D,Ref Taxa Remuneracao BTC BITH
+515,17/04/2025,ctps11,ricov,1.23,D,Rendimento CPTS S/15
+516,14/04/2025,tvri11,ricov,413.03,D,Rendimento tvri11 S/401
+517,14/04/2025,hgbs11,ricov,17.60,D,Rendimento HGBS S/11
+518,14/04/2025,xplg11,ricov,3.28,D,Rendimento xplg11 S/4
+519,14/04/2025,visc11,ricov,11.20,D,Rendimento visc11 S/14
+520,03/04/2025,tvri11,ricov,18911.77,D,Operacoes em bolsa NOTA 108625391,quant:-212
+520b,03/04/2025,ricov,bith,18681.87,C,Operacoes em bolsa NOTA 108625391,quant:170
+521,21/03/2025,ctps11,ricov,1.20,D,Rendimento CPTS S/15
+522,19/03/2025,ricov,vinicius_transferencia,14186.00,C,TED retirada BCO 260
+523,19/03/2025,tvri11,ricov,13518.91,D,Operacoes em bolsa NOTA 107473280,quant:-150
+524,18/03/2025,xplg11,ricov,3.28,D,Rendimento xplg11 S/4
+525,18/03/2025,visc11,ricov,11.20,D,Rendimento visc11 S/14
+526,18/03/2025,tvri11,ricov,635.51,D,Rendimento tvri11 S/617
+527,18/03/2025,hgbs11,ricov,17.60,D,Rendimento HGBS S/11
+528,14/03/2025,ricov,vinicius_transferencia,5965.00,C,TED retirada BCO 260
+529,13/03/2025,tvri11,ricov,5964.48,D,Operacoes em bolsa NOTA 107110910,quant:-66
+530,27/02/2025,ricov,vinicius_transferencia,3044.00,C,TED retirada BCO 260
+531,27/02/2025,XPLG11,ricov,3043.83,D,Operacoes em bolsa NOTA 106283647,quant:-32
+532,20/02/2025,ricov,vinicius_transferencia,695.00,C,TED retirada BCO 260
+533,19/02/2025,ctps11,ricov,1.12,D,Rendimento CPTS S/15
+534,14/02/2025,xplg11,ricov,29.52,D,Rendimento xplg11 S/36
+535,14/02/2025,visc11,ricov,11.20,D,Rendimento visc11 S/14
+536,14/02/2025,tvri11,ricov,635.51,D,Rendimento tvri11 S/617
+537,14/02/2025,hgbs11,ricov,17.60,D,Rendimento HGBS S/11
+538,10/02/2025,ricov,vinicius_transferencia,1390.00,C,TED retirada BCO 260
+539,20/01/2025,ctps11,ricov,1.12,D,Rendimento CPTS S/15
+540,15/01/2025,visc11,ricov,11.20,D,Rendimento visc11 S/14
+541,15/01/2025,tvri11,ricov,604.66,D,Rendimento tvri11 S/617
+542,15/01/2025,hgbs11,ricov,17.60,D,Rendimento HGBS S/11
+543,14/01/2025,xplg11,ricov,28.08,D,Rendimento xplg11 S/36
+544,18/12/2024,ctps11,ricov,1.12,D,Rendimento CPTS S/15
+545,13/12/2024,xplg11,ricov,28.08,D,Rendimento xplg11 S/36
+546,13/12/2024,visc11,ricov,11.20,D,Rendimento visc11 S/14
+547,13/12/2024,tvri11,ricov,604.66,D,Rendimento tvri11 S/617
+548,13/12/2024,hgbs11,ricov,17.60,D,Rendimento HGBS S/11
+549,25/11/2024,ricov,xplg11,1245.12,C,Operacoes em bolsa,quant:13
+550,21/11/2024,ctps11,ricov,0.93,D,Rendimento CPTS S/15
+551,14/11/2024,xplg11,ricov,17.94,D,Rendimento xplg11 S/23
+552,14/11/2024,visc11,ricov,11.20,D,Rendimento visc11 S/14
+553,14/11/2024,tvri11,ricov,604.66,D,Rendimento tvri11 S/617
+554,14/11/2024,hgbs11,ricov,17.60,D,Rendimento HGBS S/11
+555,17/10/2024,ctps11,ricov,1.08,D,Rendimento CPTS S/15
+556,14/10/2024,xplg11,ricov,17.94,D,Rendimento xplg11 S/23
+557,14/10/2024,visc11,ricov,11.20,D,Rendimento visc11 S/14
+558,14/10/2024,tvri11,ricov,604.66,D,Rendimento tvri11 S/617
+559,14/10/2024,hgbs11,ricov,17.60,D,Rendimento HGBS S/11
+560,18/09/2024,ricov,vinicius_transferencia,1350.00,C,TED retirada BCO 260
+561,18/09/2024,ctps11,ricov,1.21,D,Rendimento CPTS S/15
+562,13/09/2024,xplg11,ricov,17.94,D,Rendimento xplg11 S/23
+563,13/09/2024,visc11,ricov,11.62,D,Rendimento visc11 S/14
+564,13/09/2024,tvri11,ricov,604.66,D,Rendimento tvri11 S/617
+565,13/09/2024,hgbs11,ricov,17.60,D,Rendimento HGBS S/11
+566,19/08/2024,ctps11,ricov,1.21,D,Rendimento CPTS S/15
+567,14/08/2024,xplg11,ricov,17.94,D,Rendimento xplg11 S/23
+568,14/08/2024,visc11,ricov,11.90,D,Rendimento visc11 S/14
+569,14/08/2024,tvri11,ricov,604.66,D,Rendimento tvri11 S/617
+570,14/08/2024,hgbs11,ricov,17.60,D,Rendimento HGBS S/11
+571,17/07/2024,ricov,vinicius_transferencia,2100.00,C,TED retirada BCO 260
+572,17/07/2024,ctps11,ricov,1.15,D,Rendimento CPTS S/15
+573,12/07/2024,xplg11,ricov,17.94,D,Rendimento xplg11 S/23
+574,12/07/2024,visc11,ricov,11.90,D,Rendimento visc11 S/14
+575,12/07/2024,tvri11,ricov,598.49,D,Rendimento tvri11 S/617
+576,12/07/2024,hgbs11,ricov,19.25,D,Rendimento HGBS S/11
+577,19/06/2024,ctps11,ricov,1.17,D,Rendimento CPTS S/15
+578,14/06/2024,xplg11,ricov,17.94,D,Rendimento xplg11 S/23
+579,14/06/2024,visc11,ricov,14.00,D,Rendimento visc11 S/14
+580,14/06/2024,tvri11,ricov,598.49,D,Rendimento tvri11 S/617
+581,14/06/2024,hgbs11,ricov,19.25,D,Rendimento HGBS S/11
+582,20/05/2024,ctps11,ricov,1.20,D,Rendimento CPTS S/15
+583,15/05/2024,xplg11,ricov,17.94,D,Rendimento xplg11 S/23
+584,15/05/2024,visc11,ricov,14.00,D,Rendimento visc11 S/14
+585,15/05/2024,tvri11,ricov,759.51,D,Rendimento tvri11 S/783
+586,15/05/2024,hgbs11,ricov,19.25,D,Rendimento HGBS S/11
+587,09/05/2024,ricov,vinicius_transferencia,19800.00,C,TED retirada BCO 260
+588,08/05/2024,lvbi11,ricov,23.40,D,Rendimento LVBI S/26
+589,08/05/2024,tvri11,ricov,16807.50,D,Operacoes em bolsa NOTA 87342445,quant:-166
+589b,08/05/2024,lvbi11,ricov,2999.27,D,Operacoes em bolsa NOTA 87342445,quant:-26
+590,17/04/2024,ricov,vinicius_transferencia,19950.00,C,TED retirada BCO 260
+591,17/04/2024,ctps11,ricov,1.18,D,Rendimento CPTS S/15
+592,15/04/2024,ivvb11,ricov,0.37,C,Taxa intermediacao doador IVVB11
+593,15/04/2024,ivvb11,ricov,0.16,C,IRRF BTC IVVB
+594,15/04/2024,ivvb11,ricov,0.73,D,Ref Taxa Remuneracao BTC IVVB
+595,15/04/2024,ivvb11,ricov,873.03,D,Operacoes em bolsa NOTA 85897451,quant:-3
+595b,15/04/2024,taee,ricov,18135,D,Operacoes em bolsa NOTA 85897451,quant:-500
+596,12/04/2024,xplg11,ricov,17.94,D,Rendimento xplg11 S/23
+597,12/04/2024,visc11,ricov,14.00,D,Rendimento visc11 S/14
+598,12/04/2024,tvri11,ricov,759.51,D,Rendimento tvri11 S/783
+599,12/04/2024,hgbs11,ricov,19.25,D,Rendimento HGBS S/11
+600,05/04/2024,lvbi11,ricov,23.40,D,Rendimento LVBI S/26
+601,19/03/2024,ctps11,ricov,1.14,D,Rendimento CPTS S/15
+602,19/03/2024,ricov,lvbi11,829.14,C,Operacoes em bolsa NOTA 84313740,quant:7
+603,14/03/2024,xplg11,ricov,17.94,D,Rendimento xplg11 S/23
+604,14/03/2024,visc11,ricov,14.00,D,Rendimento visc11 S/14
+605,14/03/2024,tvri11,ricov,759.51,D,Rendimento tvri11 S/783
+606,14/03/2024,hgbs11,ricov,19.25,D,Rendimento HGBS S/11
+607,14/03/2024,ivvb11,ricov,0.18,C,IRRF BTC IVVB
+608,14/03/2024,ivvb11,ricov,0.83,D,Ref Taxa Remuneracao BTC IVVB
+609,14/03/2024,ivvb11,ricov,0.41,C,Taxa intermediacao doador IVVB11
+610,07/03/2024,lvbi11,ricov,17.10,D,Rendimento LVBI S/19
+611,21/02/2024,ctps11,ricov,1.05,D,Rendimento CPTS S/15
+612,20/02/2024,ricov,visc11,726.27,C,Operacoes em bolsa NOTA 82379346,quant:6
+613,16/02/2024,xplg11,ricov,17.94,D,Rendimento xplg11 S/23
+614,16/02/2024,visc11,ricov,8.00,D,Rendimento visc11 S/8
+615,16/02/2024,tvri11,ricov,759.51,D,Rendimento tvri11 S/783
+616,16/02/2024,hgbs11,ricov,19.25,D,Rendimento HGBS S/11
+617,08/02/2024,taee,ricov,3.05,C,Taxa intermediacao doador TAEE11
+618,08/02/2024,taee,ricov,6.10,D,Ref Taxa Remuneracao BTC TAEE
+619,08/02/2024,taee,ricov,1.37,C,IRRF BTC TAEE
+620,07/02/2024,lvbi11,ricov,19.95,D,Rendimento LVBI S/19
+621,06/02/2024,ivvb11,ricov,0.39,C,Taxa intermediacao doador IVVB11
+622,06/02/2024,ivvb11,ricov,0.79,D,Ref Taxa Remuneracao BTC IVVB
+623,06/02/2024,ivvb11,ricov,0.17,C,IRRF BTC IVVB
+624,24/01/2024,ricov,xplg11,2534.37.56,C,Operacoes em bolsa NOTA 80911636,quant:23
+624b,24/01/2024,hgbs11,ricov,2543.55,C,Operacoes em bolsa NOTA 80911636,quant:11
+624c,24/01/2024,ricov,lvbi11,5014.38,D,Operacoes em bolsa NOTA 80911636,quant:-42
+625,18/01/2024,ctps11,ricov,0.97,D,Rendimento CPTS S/15
+626,18/01/2024,ricov,visc11,969.08,C,Operacoes em bolsa NOTA 80557627,quant:8
+628,15/01/2024,tvri11,ricov,712.53,D,Rendimento tvri11 S/783
+630,11/01/2024,taee,ricov,8.02,C,Taxa intermediacao doador TAEE11
+631,11/01/2024,taee,ricov,3.60,C,IRRF BTC TAEE
+632,11/01/2024,taee,ricov,16.03,D,Ref Taxa Remuneracao BTC TAEE
+633,08/01/2024,lvbi11,ricov,54.90,D,Rendimento LVBI S/61
+634,02/01/2024,ivvb11,ricov,0.40,C,Taxa intermediacao doador IVVB11
+635,02/01/2024,ivvb11,ricov,0.80,D,Ref Taxa Remuneracao BTC IVVB
+636,02/01/2024,ivvb11,ricov,0.18,C,IRRF BTC IVVB
+637,20/12/2023,ricov,lvbi11,963.97,C,Operacoes em bolsa NOTA 78994306,quant:1
+638,15/12/2023,taee,ricov,5.91,D,Dividendos TAEE11 S/500
+639,15/12/2023,taee,ricov,247.33,D,Juros s/capital TAEE11 S/500
+640,14/12/2023,tvri11,ricov,703.43,D,Rendimento tvri11 S/773
+641,07/12/2023,lvbi11,ricov,54.90,D,Rendimento LVBI S/61
+642,23/11/2023,ivvb11,ricov,0.29,C,Taxa intermediacao doador IVVB11
+643,23/11/2023,ivvb11,ricov,0.59,D,Ref Taxa Remuneracao BTC IVVB
+644,23/11/2023,ivvb11,ricov,0.13,C,IRRF BTC IVVB
+645,21/11/2023,ricov,tvri11,729.57,C,Operacoes em bolsa NOTA 77188113,quant:8
+646,16/11/2023,tvri11,ricov,696.15,D,Rendimento tvri11 S/765
+647,08/11/2023,lvbi11,ricov,53.07,D,Rendimento LVBI S/61
+648,24/10/2023,taee,ricov,6.51,C,Taxa intermediacao doador TAEE11
+649,24/10/2023,taee,ricov,12.99,D,Ref Taxa Remuneracao BTC TAEE
+650,24/10/2023,taee,ricov,2.92,C,IRRF BTC TAEE
+651,18/10/2023,ricov,tvri11,796.54,C,Operacoes em bolsa NOTA 75359400,quant:9
+652,17/10/2023,ivvb11,ricov,0.23,C,Taxa intermediacao doador IVVB11
+653,17/10/2023,ivvb11,ricov,0.47,D,Ref Taxa Remuneracao BTC IVVB
+654,17/10/2023,ivvb11,ricov,0.10,C,IRRF BTC IVVB
+655,16/10/2023,tvri11,ricov,680.40,D,Rendimento BBPO11 S/756
+656,06/10/2023,lvbi11,ricov,48.19,D,Rendimento LVBI S/61
+657,20/09/2023,ricov,tvri11,668.61,C,Operacoes em bolsa NOTA 73972318,quant:7
+658,15/09/2023,tvri11,ricov,674.10,D,Rendimento BBPO11 S/749
+659,11/09/2023,ivvb11,ricov,0.30,C,Taxa intermediacao doador IVVB11
+660,11/09/2023,ivvb11,ricov,0.60,D,Ref Taxa Remuneracao BTC IVVB
+661,11/09/2023,ivvb11,ricov,0.13,C,IRRF BTC IVVB
+662,08/09/2023,lvbi11,ricov,48.19,D,Rendimento LVBI S/61
+663,17/08/2023,ricov,tvri11,1167.34,C,Operacoes em bolsa NOTA 72205009,quant:12
+664,15/08/2023,klbn,ricov,190.14,D,Dividendos KLBN4 S/3900
+665,14/08/2023,tvri11,ricov,663.30,D,Rendimento BBPO11 S/737
+666,10/08/2023,klbn4,ricov,17940.00,D,Operacoes em bolsa NOTA 71812492,quant:-3900
+666b,10/08/2023,ricov,taee,17725,D,Operacoes em bolsa NOTA 71812492,quant:500
+667,07/08/2023,lvbi11,ricov,48.19,D,Rendimento LVBI S/61
+668,04/08/2023,ivvb11,ricov,0.28,C,Taxa intermediacao doador IVVB11
+669,04/08/2023,ivvb11,ricov,0.55,D,Ref Taxa Remuneracao BTC IVVB
+670,04/08/2023,ivvb11,ricov,0.12,C,IRRF BTC IVVB
+671,02/08/2023,ricov,tvri11,981.68,C,Operacoes em bolsa NOTA 71314663,quant:1
+672,14/07/2023,tvri11,ricov,637.20,D,Rendimento BBPO11 S/708
+673,07/07/2023,lvbi11,ricov,47.58,D,Rendimento LVBI S/61
+674,07/07/2023,ricov,tvri11,4506.88,C,Operacoes em bolsa NOTA 69964153,quant:19
+675,05/07/2023,vinicius_transferencia,ricov,3000.00,D,TED recebido BCO 260
+676,15/06/2023,tvri11,ricov,637.20,D,Rendimento BBPO11 S/708
+677,07/06/2023,lvbi11,ricov,46.36,D,Rendimento LVBI S/61
+678,16/05/2023,klbn,ricov,197.51,D,Dividendos KLBN4 S/2800
+679,16/05/2023,ricov,klbn4,1995.58,C,Operacoes em bolsa NOTA 67063349,quant:500
+680,15/05/2023,tvri11,ricov,637.20,D,Rendimento BBPO11 S/708
+681,08/05/2023,lvbi11,ricov,46.36,D,Rendimento LVBI S/61
+682,17/04/2023,tvri11,ricov,637.20,D,Rendimento BBPO11 S/708
+683,10/04/2023,lvbi11,ricov,45.75,D,Rendimento LVBI S/61
+684,14/03/2023,tvri11,ricov,637.20,D,Rendimento BBPO11 S/708
+685,07/03/2023,lvbi11,ricov,43.92,D,Rendimento LVBI S/61
+686,24/02/2023,klbn,ricov,175.57,D,Dividendos KLBN4 S/2800
+687,22/02/2023,klbn,ricov,6.12,D,Juros s/capital KLBN4 S/1100
+688,14/02/2023,tvri11,ricov,637.20,D,Rendimento BBPO11 S/708
+689,07/02/2023,lvbi11,ricov,45.75,D,Rendimento LVBI S/61
+690,23/01/2023,ricov,klbn4,6870.05,C,Operacoes em bolsa NOTA 61471361,quant:400
+691,19/01/2023,vinicius_transferencia,ricov,6000.00,D,TED recebido BCO 260
+692,13/01/2023,tvri11,ricov,651.36,D,Rendimento BBPO11 S/708
+693,06/01/2023,lvbi11,ricov,45.75,D,Rendimento LVBI S/61
+694,20/12/2022,ricov,lvbi11,4511.34,C,Operacoes em bolsa NOTA 59854079,quant:61
+695,15/12/2022,vinicius_transferencia,ricov,4000.00,D,TED recebido BCO 260

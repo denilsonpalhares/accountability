@@ -27,6 +27,12 @@ accounts_tree = {
         "1.1.2.4" => { name: "COINBASE", type: "ASSET", nature: "DEBIT", analytic: true, alias: "coinbase" },
         "1.1.2.5" => { name: "RDC", type: "ASSET", nature: "DEBIT", analytic: true, alias: "rdc" },
         "1.1.2.6" => { name: "EMPRESTIMO CONSORCIO", type: "ASSET", nature: "DEBIT", analytic: true, alias: "emp_consorcio" },
+        "1.1.2.7" => { name: "B3", type: "ASSET", nature: "DEBIT", analytic: false, alias: "", children: {
+          "1.1.2.3.1" => { name: "RICO VINICIUS", type: "ASSET", nature: "DEBIT", analytic: true, alias: "ricov" },
+          "1.1.2.3.2" => { name: "RICO FILLIPE", type: "ASSET", nature: "DEBIT", analytic: true, alias: "ricof" },
+          "1.1.2.3.3" => { name: "TVRI 11", type: "ASSET", nature: "DEBIT", analytic: true, alias: "tvri11" }
+          
+        }},
         
       }}
     }},

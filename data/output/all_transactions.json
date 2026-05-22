@@ -28964,19 +28964,6 @@
     "cost_center": null
   },
   {
-    "id": "5f9396550de87",
-    "date": "2026-01-05",
-    "description": "CRED.TR.CT.INTERCRE",
-    "details": "REM.: CONFECCOES VIEGAS LTDA | Transferência Pix | CONFECCOES VIEGAS LTDA | 03.705.242 0001-79 | DOC.: 3180",
-    "document": "03.705.242 0001-79",
-    "value": 90000,
-    "nature": "DEBIT",
-    "account_alias": "sicoob",
-    "counter_account": "salario_lavras",
-    "raw_line": "05/01    CRED.TR.CT.INTERCRE                                             900,00C",
-    "cost_center": null
-  },
-  {
     "id": "ad6f5c4a87d7f",
     "date": "2026-01-05",
     "description": "CRÉD.TED-STR",
@@ -28987,19 +28974,6 @@
     "account_alias": "sicoob",
     "counter_account": "salario_alfenas",
     "raw_line": "ad6f5c4a87d7f,05/01/2026,CRÉD.TED-STR,900.00,D,FACILITATES CARD | 35.772.114 0001-34 | CODIGO TED: T1032761806 | TEXTO LIVRE DO PAF | DOC.: 353604348,salario_alfenas,",
-    "cost_center": null
-  },
-  {
-    "id": "ad6f5c4a87d7f",
-    "date": "2026-01-05",
-    "description": "CRÉD.TED-STR",
-    "details": "FACILITATES CARD | 35.772.114 0001-34 | CODIGO TED: T1032761806 | TEXTO LIVRE DO PAF | DOC.: 353604348",
-    "document": "35.772.114 0001-34",
-    "value": 90000,
-    "nature": "DEBIT",
-    "account_alias": "sicoob",
-    "counter_account": "salario_lavras",
-    "raw_line": "05/01   CRÉD.TED-STR                                                 900,00C",
     "cost_center": null
   },
   {
@@ -29016,19 +28990,6 @@
     "cost_center": null
   },
   {
-    "id": "b5298c536b634",
-    "date": "2026-01-05",
-    "description": "DÉB.CONV.PREFEITURA",
-    "details": "DOC.: 5643292",
-    "document": null,
-    "value": 5097,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "impostos",
-    "raw_line": "05/01    DÉB.CONV.PREFEITURA                                              50,97D",
-    "cost_center": null
-  },
-  {
     "id": "4707d8b3d8c5c",
     "date": "2026-01-06",
     "description": "DÉB.CNV.EN.ELET.GAS",
@@ -29039,19 +29000,6 @@
     "account_alias": "sicoob",
     "counter_account": "energia",
     "raw_line": "4707d8b3d8c5c,06/01/2026,DÉB.CNV.EN.ELET.GAS,140.43,C,DOC.: CEMIG DIST,energia,",
-    "cost_center": null
-  },
-  {
-    "id": "4707d8b3d8c5c",
-    "date": "2026-01-06",
-    "description": "DÉB.CNV.EN.ELET.GAS",
-    "details": "DOC.: CEMIG DIST",
-    "document": null,
-    "value": 14043,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "energia",
-    "raw_line": "06/01    DÉB.CNV.EN.ELET.GAS                                             140,43D",
     "cost_center": null
   },
   {
@@ -29133,19 +29081,6 @@
     "cost_center": null
   },
   {
-    "id": "01b9460c4a11c",
-    "date": "2026-01-09",
-    "description": "PIX EMIT.OUTRA IF",
-    "details": "Pagamento Pix | ***.779.216-** | ingles Thais e deni | DOC.: Pix",
-    "document": null,
-    "value": 20000,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "09/01    PIX EMIT.OUTRA IF                                               200,00D",
-    "cost_center": null
-  },
-  {
     "id": "083befb2de3a0",
     "date": "2026-01-09",
     "description": "DEP.DINHEIRO INTERC",
@@ -29156,19 +29091,6 @@
     "account_alias": "sicoob",
     "counter_account": "salario_congonhas",
     "raw_line": "083befb2de3a0,09/01/2026,DEP.DINHEIRO INTERC,900.00,D,CPF: 045.278.666-56 | ENVELOPE: 1610969766 | DOC.: 4092,salario_congonhas,",
-    "cost_center": null
-  },
-  {
-    "id": "083befb2de3a0",
-    "date": "2026-01-09",
-    "description": "DEP.DINHEIRO INTERC",
-    "details": "CPF: 045.278.666-56 | ENVELOPE: 1610969766 | DOC.: 4092",
-    "document": "045.278.666-56",
-    "value": 90000,
-    "nature": "DEBIT",
-    "account_alias": "sicoob",
-    "counter_account": "salario_congonhas",
-    "raw_line": "09/01    DEP.DINHEIRO INTERC                                             900,00C",
     "cost_center": null
   },
   {
@@ -29198,19 +29120,6 @@
     "cost_center": null
   },
   {
-    "id": "270750508479d",
-    "date": "2026-01-12",
-    "description": "DÉB.TIT.COMPE.EFETI",
-    "details": "DOC.: 5655118",
-    "document": null,
-    "value": 9990,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "12/01    DÉB.TIT.COMPE.EFETI                                              99,90D",
-    "cost_center": null
-  },
-  {
     "id": "a6d02fa2d9a6c",
     "date": "2026-01-12",
     "description": "PIX EMIT.OUTRA IF",
@@ -29221,19 +29130,6 @@
     "account_alias": "sicoob",
     "counter_account": "unimed",
     "raw_line": "a6d02fa2d9a6c,12/01/2026,PIX EMIT.OUTRA IF,1031.10,C,Pagamento Pix | ***.483.396-** | uni | DOC.: Pix,unimed,",
-    "cost_center": null
-  },
-  {
-    "id": "a6d02fa2d9a6c",
-    "date": "2026-01-12",
-    "description": "PIX EMIT.OUTRA IF",
-    "details": "Pagamento Pix | ***.483.396-** | uni | DOC.: Pix",
-    "document": null,
-    "value": 103110,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "unimed",
-    "raw_line": "12/01    PIX EMIT.OUTRA IF                                               1.031,10 D",
     "cost_center": null
   },
   {
@@ -29250,19 +29146,6 @@
     "cost_center": null
   },
   {
-    "id": "b084757d01b1f",
-    "date": "2026-01-12",
-    "description": "PIX EMIT.OUTRA IF",
-    "details": "Pagamento Pix | 32.246.162 0001-09 | DOC.: Pix",
-    "document": "32.246.162 0001-09",
-    "value": 9115,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "denilson_pessoal",
-    "raw_line": "12/01    PIX EMIT.OUTRA IF                                                91,15D",
-    "cost_center": null
-  },
-  {
     "id": "2420b94ed85d4",
     "date": "2026-01-13",
     "description": "DEP.DINHEIRO INTERC",
@@ -29273,19 +29156,6 @@
     "account_alias": "sicoob",
     "counter_account": "salario_mariana",
     "raw_line": "2420b94ed85d4,13/01/2026,DEP.DINHEIRO INTERC,900.00,D,CPF: 070.325.176-76 | DOC.: 4092,salario_mariana,",
-    "cost_center": null
-  },
-  {
-    "id": "2420b94ed85d4",
-    "date": "2026-01-13",
-    "description": "DEP.DINHEIRO INTERC",
-    "details": "CPF: 070.325.176-76 | DOC.: 4092",
-    "document": "070.325.176-76",
-    "value": 90000,
-    "nature": "DEBIT",
-    "account_alias": "sicoob",
-    "counter_account": "salario_mariana",
-    "raw_line": "13/01    DEP.DINHEIRO INTERC                                             900,00C",
     "cost_center": null
   },
   {
@@ -29302,19 +29172,6 @@
     "cost_center": null
   },
   {
-    "id": "69d50abcb82db",
-    "date": "2026-01-13",
-    "description": "DEP.DINHEIRO INTERC",
-    "details": "CPF: 066.427.766-74 | ENVELOPE: 1077254751 | DOC.: 4117",
-    "document": "066.427.766-74",
-    "value": 90000,
-    "nature": "DEBIT",
-    "account_alias": "sicoob",
-    "counter_account": "salario_nova_serrana",
-    "raw_line": "13/01    DEP.DINHEIRO INTERC                                             900,00C",
-    "cost_center": null
-  },
-  {
     "id": "fe3bd6814785e",
     "date": "2026-01-13",
     "description": "DEP.DINHEIRO INTERC",
@@ -29325,19 +29182,6 @@
     "account_alias": "sicoob",
     "counter_account": "salario_itauna",
     "raw_line": "fe3bd6814785e,13/01/2026,DEP.DINHEIRO INTERC,900.00,D,CPF: 158.106.196-06 | DOC.: 4092,salario_itauna,",
-    "cost_center": null
-  },
-  {
-    "id": "fe3bd6814785e",
-    "date": "2026-01-13",
-    "description": "DEP.DINHEIRO INTERC",
-    "details": "CPF: 158.106.196-06 | DOC.: 4092",
-    "document": "158.106.196-06",
-    "value": 90000,
-    "nature": "DEBIT",
-    "account_alias": "sicoob",
-    "counter_account": "salario_itauna",
-    "raw_line": "13/01    DEP.DINHEIRO INTERC                                             900,00C",
     "cost_center": null
   },
   {
@@ -29354,19 +29198,6 @@
     "cost_center": null
   },
   {
-    "id": "204c892bf5fcb",
-    "date": "2026-01-14",
-    "description": "DB.TR.C.DIF.TIT.INT",
-    "details": "FAV.: LTP ENTREGAS LTDA | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | zin11 | DOC.: 5688491",
-    "document": null,
-    "value": 167200,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "14/01    DB.TR.C.DIF.TIT.INT                                             1.672,00 D",
-    "cost_center": null
-  },
-  {
     "id": "59f89c1384726",
     "date": "2026-01-14",
     "description": "DEP.DINHEIRO INTERC",
@@ -29377,19 +29208,6 @@
     "account_alias": "sicoob",
     "counter_account": "salario_itauna",
     "raw_line": "59f89c1384726,14/01/2026,DEP.DINHEIRO INTERC,900.00,D,CPF: 008.311.246-44 | ENVELOPE: 1026883932 | DOC.: 4101,salario_itauna,",
-    "cost_center": null
-  },
-  {
-    "id": "59f89c1384726",
-    "date": "2026-01-14",
-    "description": "DEP.DINHEIRO INTERC",
-    "details": "CPF: 008.311.246-44 | ENVELOPE: 1026883932 | DOC.: 4101",
-    "document": "008.311.246-44",
-    "value": 90000,
-    "nature": "DEBIT",
-    "account_alias": "sicoob",
-    "counter_account": "salario_itauna",
-    "raw_line": "14/01    DEP.DINHEIRO INTERC                                             900,00C",
     "cost_center": null
   },
   {
@@ -29406,19 +29224,6 @@
     "cost_center": null
   },
   {
-    "id": "e6c9a0994b332",
-    "date": "2026-01-14",
-    "description": "DEP.DINHEIRO INTERC",
-    "details": "CPF: 043.248.356-08 | DOC.: 4092",
-    "document": "043.248.356-08",
-    "value": 65000,
-    "nature": "DEBIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "14/01    DEP.DINHEIRO INTERC                                             650,00C",
-    "cost_center": null
-  },
-  {
     "id": "3108d62a3dde8",
     "date": "2026-01-15",
     "description": "PIX EMIT.OUTRA IF",
@@ -29429,19 +29234,6 @@
     "account_alias": "sicoob",
     "counter_account": "denilson_pessoal",
     "raw_line": "3108d62a3dde8,15/01/2026,PIX EMIT.OUTRA IF,21.50,C,Pagamento Pix | ***.537.946-** | starf 2ed | DOC.: Pix,denilson_pessoal,",
-    "cost_center": null
-  },
-  {
-    "id": "3108d62a3dde8",
-    "date": "2026-01-15",
-    "description": "PIX EMIT.OUTRA IF",
-    "details": "Pagamento Pix | ***.537.946-** | starf 2ed | DOC.: Pix",
-    "document": null,
-    "value": 2150,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "denilson_pessoal",
-    "raw_line": "15/01   PIX EMIT.OUTRA IF                                               21,50D",
     "cost_center": null
   },
   {
@@ -29484,19 +29276,6 @@
     "cost_center": null
   },
   {
-    "id": "d38e53bbde8cd",
-    "date": "2026-01-15",
-    "description": "DEP.DINHEIRO INTERC",
-    "details": "CPF: 053.864.086-31 | ENVELOPE: 0847059532 | DOC.: 4092",
-    "document": "053.864.086-31",
-    "value": 90000,
-    "nature": "DEBIT",
-    "account_alias": "sicoob",
-    "counter_account": "salario_nova_serrana",
-    "raw_line": "15/01   DEP.DINHEIRO INTERC                                            900,00C",
-    "cost_center": null
-  },
-  {
     "id": "e663874577d76",
     "date": "2026-01-15",
     "description": "Porto Seguro Seguros - Parcela 9/10",
@@ -29536,19 +29315,6 @@
     "cost_center": null
   },
   {
-    "id": "f48d86caae0da",
-    "date": "2026-01-15",
-    "description": "DÉB.CONV.SANEAMENTO",
-    "details": "DOC.: AGUAS PARA",
-    "document": null,
-    "value": 52870,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "agua",
-    "raw_line": "15/01   DÉB.CONV.SANEAMENTO                                            528,70D",
-    "cost_center": null
-  },
-  {
     "id": "d409e74d0067c",
     "date": "2026-01-16",
     "description": "DÉB.SAQUE INTERCRED",
@@ -29559,19 +29325,6 @@
     "account_alias": "sicoob",
     "counter_account": "caixa_geral",
     "raw_line": "d409e74d0067c,16/01/2026,DÉB.SAQUE INTERCRED,2000.00,C,DOC.: 4034,caixa_geral,",
-    "cost_center": null
-  },
-  {
-    "id": "d409e74d0067c",
-    "date": "2026-01-16",
-    "description": "DÉB.SAQUE INTERCRED",
-    "details": "DOC.: 4034",
-    "document": null,
-    "value": 200000,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "caixa_geral",
-    "raw_line": "16/01   DÉB.SAQUE INTERCRED                                                  D",
     "cost_center": null
   },
   {
@@ -29601,19 +29354,6 @@
     "cost_center": null
   },
   {
-    "id": "c075852b99286",
-    "date": "2026-01-19",
-    "description": "DEP.DINHEIRO INTERC",
-    "details": "CPF: 140.190.076-32 | ENVELOPE: 1839925839 | DOC.: 4034",
-    "document": "140.190.076-32",
-    "value": 90000,
-    "nature": "DEBIT",
-    "account_alias": "sicoob",
-    "counter_account": "salario_para_de_minas",
-    "raw_line": "19/01   DEP.DINHEIRO INTERC                                            900,00C",
-    "cost_center": null
-  },
-  {
     "id": "2cf63ca8b16ff",
     "date": "2026-01-22",
     "description": "Saldo em atraso",
@@ -29640,19 +29380,6 @@
     "cost_center": "2026_01"
   },
   {
-    "id": "973720042e911",
-    "date": "2026-01-22",
-    "description": "DÉB.CONV.DEM.EMPRES",
-    "details": "DOC.: DBAUTO VIS",
-    "document": null,
-    "value": 61030,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "sicoob_cartao",
-    "raw_line": "22/01   DÉB.CONV.DEM.EMPRES                                            610,30D",
-    "cost_center": null
-  },
-  {
     "id": "9a1a5967f6b1c",
     "date": "2026-01-23",
     "description": "PIX EMIT.OUTRA IF",
@@ -29663,19 +29390,6 @@
     "account_alias": "sicoob",
     "counter_account": "desconhecido",
     "raw_line": "9a1a5967f6b1c,23/01/2026,PIX EMIT.OUTRA IF,186.00,C,Pagamento Pix | ***.745.196-** | DOC.: Pix,desconhecido,",
-    "cost_center": null
-  },
-  {
-    "id": "9a1a5967f6b1c",
-    "date": "2026-01-23",
-    "description": "PIX EMIT.OUTRA IF",
-    "details": "Pagamento Pix | ***.745.196-** | DOC.: Pix",
-    "document": null,
-    "value": 18600,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "23/01   PIX EMIT.OUTRA IF                                              186,00D",
     "cost_center": null
   },
   {
@@ -29692,19 +29406,6 @@
     "cost_center": null
   },
   {
-    "id": "f514cae61f0b2",
-    "date": "2026-01-23",
-    "description": "DÉB.SAQUE INTERCRED",
-    "details": "DOC.: 3113",
-    "document": null,
-    "value": 200000,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "caixa_geral",
-    "raw_line": "23/01   DÉB.SAQUE INTERCRED                                                  D",
-    "cost_center": null
-  },
-  {
     "id": "f33d9a6b87554",
     "date": "2026-01-26",
     "description": "CRED.TR.CT.INTERCRE",
@@ -29718,19 +29419,6 @@
     "cost_center": null
   },
   {
-    "id": "f33d9a6b87554",
-    "date": "2026-01-26",
-    "description": "CRED.TR.CT.INTERCRE",
-    "details": "REM.: DANIELE APARECIDA DA SILVA | DOC.: 4034",
-    "document": null,
-    "value": 1000000,
-    "nature": "DEBIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "26/01   CRED.TR.CT.INTERCRE                                           10.000,00 C",
-    "cost_center": null
-  },
-  {
     "id": "7b5edb2e6f7ed",
     "date": "2026-01-28",
     "description": "DÉB.CONV.PREFEITURA",
@@ -29741,19 +29429,6 @@
     "account_alias": "sicoob",
     "counter_account": "impostos",
     "raw_line": "7b5edb2e6f7ed,28/01/2026,DÉB.CONV.PREFEITURA,50.91,C,DOC.: 5738897,impostos,",
-    "cost_center": null
-  },
-  {
-    "id": "7b5edb2e6f7ed",
-    "date": "2026-01-28",
-    "description": "DÉB.CONV.PREFEITURA",
-    "details": "DOC.: 5738897",
-    "document": null,
-    "value": 5091,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "impostos",
-    "raw_line": "28/01   DÉB.CONV.PREFEITURA                                             50,91D",
     "cost_center": null
   },
   {
@@ -30004,19 +29679,6 @@
     "cost_center": null
   },
   {
-    "id": "c8917e270eacc",
-    "date": "2026-02-02",
-    "description": "PIX.EMIT.OUT IF-MSM",
-    "details": "Pagamento Pix | ***.447.126-** | pgto emp geraldo | DOC.: Pix",
-    "document": null,
-    "value": 189700,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "02/02   PIX.EMIT.OUT IF-MSM                                            1.897,00 D",
-    "cost_center": null
-  },
-  {
     "id": "e04b653b7f875",
     "date": "2026-02-02",
     "description": "DEB.EMI.TED MSM.TIT",
@@ -30027,19 +29689,6 @@
     "account_alias": "sicoob",
     "counter_account": "fillipe_transferencia",
     "raw_line": "e04b653b7f875,02/02/2026,DEB.EMI.TED MSM.TIT,5040.50,C,FILLIPE PEREIRA PALHARES | DOC.: 5755446,fillipe_transferencia",
-    "cost_center": null
-  },
-  {
-    "id": "e04b653b7f875",
-    "date": "2026-02-02",
-    "description": "DEB.EMI.TED MSM.TIT",
-    "details": "FILLIPE PEREIRA PALHARES | DOC.: 5755446",
-    "document": null,
-    "value": 504050,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "fillipe_transferencia",
-    "raw_line": "02/02   DEB.EMI.TED MSM.TIT                                            5.040,50 D",
     "cost_center": null
   },
   {
@@ -30066,19 +29715,6 @@
     "account_alias": "sicoob",
     "counter_account": "energia",
     "raw_line": "28f051a593943,06/02/2026,DÉB.CNV.EN.ELET.GAS,140.55,C,DOC.: CEMIG DIST,energia",
-    "cost_center": null
-  },
-  {
-    "id": "28f051a593943",
-    "date": "2026-02-06",
-    "description": "DÉB.CNV.EN.ELET.GAS",
-    "details": "DOC.: CEMIG DIST",
-    "document": null,
-    "value": 14055,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "energia",
-    "raw_line": "06/02   DÉB.CNV.EN.ELET.GAS                                            140,55D",
     "cost_center": null
   },
   {
@@ -30355,19 +29991,6 @@
     "cost_center": null
   },
   {
-    "id": "3000c323e67ae",
-    "date": "2026-02-18",
-    "description": "PIX EMIT.OUTRA IF",
-    "details": "Pagamento Pix | ***.537.946-** | starf 2ed | DOC.: Pix",
-    "document": null,
-    "value": 2150,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "denilson_pessoal",
-    "raw_line": "18/02   PIX EMIT.OUTRA IF                                               21,50D",
-    "cost_center": null
-  },
-  {
     "id": "3d7538b371b36",
     "date": "2026-02-18",
     "description": "DÉB.CONV.SANEAMENTO",
@@ -30378,19 +30001,6 @@
     "account_alias": "sicoob",
     "counter_account": "agua",
     "raw_line": "3d7538b371b36,18/02/2026,DÉB.CONV.SANEAMENTO,662.35,C,DOC.: AGUAS PARA,agua",
-    "cost_center": null
-  },
-  {
-    "id": "3d7538b371b36",
-    "date": "2026-02-18",
-    "description": "DÉB.CONV.SANEAMENTO",
-    "details": "DOC.: AGUAS PARA",
-    "document": null,
-    "value": 66235,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "agua",
-    "raw_line": "18/02   DÉB.CONV.SANEAMENTO                                            662,35D",
     "cost_center": null
   },
   {
@@ -30420,19 +30030,6 @@
     "cost_center": null
   },
   {
-    "id": "ff03454a472ea",
-    "date": "2026-02-20",
-    "description": "PIX EMIT.OUTRA IF",
-    "details": "Pagamento Pix | ***.327.986-** | DOC.: Pix",
-    "document": null,
-    "value": 113133,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "20/02   PIX EMIT.OUTRA IF                                                    D",
-    "cost_center": null
-  },
-  {
     "id": "37d19bbac6d82",
     "date": "2026-02-23",
     "description": "DÉB.TIT.COMPE.EFETI",
@@ -30446,19 +30043,6 @@
     "cost_center": null
   },
   {
-    "id": "37d19bbac6d82",
-    "date": "2026-02-23",
-    "description": "DÉB.TIT.COMPE.EFETI",
-    "details": "DOC.: 5844649",
-    "document": null,
-    "value": 49987,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "23/02   DÉB.TIT.COMPE.EFETI                                            499,87D",
-    "cost_center": null
-  },
-  {
     "id": "d62f3bca8bd62",
     "date": "2026-02-23",
     "description": "DÉB.CONV.DEM.EMPRES",
@@ -30469,19 +30053,6 @@
     "account_alias": "sicoob",
     "counter_account": "sicoob_cartao",
     "raw_line": "d62f3bca8bd62,23/02/2026,DÉB.CONV.DEM.EMPRES,610.30,C,DOC.: DBAUTO VIS,sicoob_cartao,2026_02",
-    "cost_center": null
-  },
-  {
-    "id": "d62f3bca8bd62",
-    "date": "2026-02-23",
-    "description": "DÉB.CONV.DEM.EMPRES",
-    "details": "DOC.: DBAUTO VIS",
-    "document": null,
-    "value": 61030,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "sicoob_cartao",
-    "raw_line": "23/02   DÉB.CONV.DEM.EMPRES                                            610,30D",
     "cost_center": null
   },
   {
@@ -30758,19 +30329,6 @@
     "cost_center": null
   },
   {
-    "id": "a04417db8f1d9",
-    "date": "2026-03-02",
-    "description": "Pagamento recebido",
-    "details": "",
-    "document": null,
-    "value": 61883,
-    "nature": "DEBIT",
-    "account_alias": "nubank_cartao",
-    "counter_account": "desconhecido",
-    "raw_line": "a04417db8f1d9,02/03/2026,Pagamento recebido,618.83,D,,desconhecido",
-    "cost_center": null
-  },
-  {
     "id": "f7fefbfcb4a91",
     "date": "2026-03-02",
     "description": "Pagamento de fatura 618,83",
@@ -30779,8 +30337,8 @@
     "value": 61883,
     "nature": "CREDIT",
     "account_alias": "nubank",
-    "counter_account": "desconhecido",
-    "raw_line": "f7fefbfcb4a91,02/03/2026,\"Pagamento de fatura 618,83\",618.83,C,\"\",desconhecido",
+    "counter_account": "nubank_cartao",
+    "raw_line": "f7fefbfcb4a91,02/03/2026,\"Pagamento de fatura 618,83\",618.83,C,\"\",nubank_cartao",
     "cost_center": null
   },
   {
@@ -30823,19 +30381,6 @@
     "cost_center": null
   },
   {
-    "id": "e9552651ab580",
-    "date": "2026-03-04",
-    "description": "PIX EMIT.OUTRA IF",
-    "details": "Pagamento Pix | ***.168.046-** | carretinha imposto | DOC.: Pix",
-    "document": null,
-    "value": 8040,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "04/03   PIX EMIT.OUTRA IF                                                80,40D",
-    "cost_center": null
-  },
-  {
     "id": "f5ef32f7ff9e8",
     "date": "2026-03-04",
     "description": "PIX EMIT.OUTRA IF",
@@ -30849,19 +30394,6 @@
     "cost_center": null
   },
   {
-    "id": "f5ef32f7ff9e8",
-    "date": "2026-03-04",
-    "description": "PIX EMIT.OUTRA IF",
-    "details": "Pagamento Pix | 18.715.615 0001-60 | DOC.: Pix",
-    "document": "18.715.615 0001-60",
-    "value": 13896,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "impostos",
-    "raw_line": "04/03   PIX EMIT.OUTRA IF                                              138,96D",
-    "cost_center": null
-  },
-  {
     "id": "fd82c6c15e54f",
     "date": "2026-03-04",
     "description": "DB.TR.C.DIF.TIT.INT",
@@ -30872,19 +30404,6 @@
     "account_alias": "sicoob",
     "counter_account": "desconhecido",
     "raw_line": "fd82c6c15e54f,04/03/2026,DB.TR.C.DIF.TIT.INT,50.00,C,FAV.: 58.195.260 JOSE MARIA PEREIRA | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 5884269,desconhecido,",
-    "cost_center": null
-  },
-  {
-    "id": "fd82c6c15e54f",
-    "date": "2026-03-04",
-    "description": "DB.TR.C.DIF.TIT.INT",
-    "details": "FAV.: 58.195.260 JOSE MARIA PEREIRA | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 5884269",
-    "document": null,
-    "value": 5000,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "04/03   DB.TR.C.DIF.TIT.INT                                             50,00D",
     "cost_center": null
   },
   {
@@ -30911,19 +30430,6 @@
     "account_alias": "sicoob",
     "counter_account": "energia",
     "raw_line": "c792ec6ca03c4,06/03/2026,DÉB.CNV.EN.ELET.GAS,141.26,C,DOC.: CEMIG DIST,energia,",
-    "cost_center": null
-  },
-  {
-    "id": "c792ec6ca03c4",
-    "date": "2026-03-06",
-    "description": "DÉB.CNV.EN.ELET.GAS",
-    "details": "DOC.: CEMIG DIST",
-    "document": null,
-    "value": 14126,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "energia",
-    "raw_line": "06/03   DÉB.CNV.EN.ELET.GAS                                             141,26D",
     "cost_center": null
   },
   {
@@ -30963,19 +30469,6 @@
     "account_alias": "sicoob",
     "counter_account": "internet",
     "raw_line": "5253952acd765,10/03/2026,DÉB.TIT.COMPE.EFETI,99.90,C,DOC.: 5887062,internet,",
-    "cost_center": null
-  },
-  {
-    "id": "5253952acd765",
-    "date": "2026-03-10",
-    "description": "DÉB.TIT.COMPE.EFETI",
-    "details": "DOC.: 5887062",
-    "document": null,
-    "value": 9990,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "10/03   DÉB.TIT.COMPE.EFETI                                              99,90D",
     "cost_center": null
   },
   {
@@ -31083,19 +30576,6 @@
     "cost_center": null
   },
   {
-    "id": "09929e1bbda99",
-    "date": "2026-03-16",
-    "description": "PIX EMIT.OUTRA IF",
-    "details": "Pagamento Pix | ***.537.946-** | starf 2ed | DOC.: Pix",
-    "document": null,
-    "value": 2150,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "denilson_pessoal",
-    "raw_line": "16/03   PIX EMIT.OUTRA IF                                                21,50D",
-    "cost_center": null
-  },
-  {
     "id": "473979550e8a8",
     "date": "2026-03-16",
     "description": "CRÉD.TED-STR",
@@ -31106,19 +30586,6 @@
     "account_alias": "sicoob",
     "counter_account": "prosisco",
     "raw_line": "473979550e8a8,16/03/2026,CRÉD.TED-STR,1987.50,D,PROSISCO PROJETOS DE SISTEMAS LTDA | 16.868.770 0001-90 | CODIGO TED: T1049304925 | DOC.: 359128458,prosisco,",
-    "cost_center": null
-  },
-  {
-    "id": "473979550e8a8",
-    "date": "2026-03-16",
-    "description": "CRÉD.TED-STR",
-    "details": "PROSISCO PROJETOS DE SISTEMAS LTDA | 16.868.770 0001-90 | CODIGO TED: T1049304925 | DOC.: 359128458",
-    "document": "16.868.770 0001-90",
-    "value": 198750,
-    "nature": "DEBIT",
-    "account_alias": "sicoob",
-    "counter_account": "prosisco",
-    "raw_line": "16/03   CRÉD.TED-STR                                                   1.987,50 C",
     "cost_center": null
   },
   {
@@ -31135,19 +30602,6 @@
     "cost_center": null
   },
   {
-    "id": "55d652970a86e",
-    "date": "2026-03-16",
-    "description": "PIX RECEB.OUTRA IF",
-    "details": "Recebimento Pix | Denilson Santos Palhares | ***.414.176-** | DOC.: Pix",
-    "document": null,
-    "value": 65000,
-    "nature": "DEBIT",
-    "account_alias": "sicoob",
-    "counter_account": "nubank",
-    "raw_line": "16/03   PIX RECEB.OUTRA IF                                              650,00C",
-    "cost_center": null
-  },
-  {
     "id": "b493d53b372cb",
     "date": "2026-03-16",
     "description": "DÉB.CONV.SANEAMENTO",
@@ -31161,19 +30615,6 @@
     "cost_center": null
   },
   {
-    "id": "b493d53b372cb",
-    "date": "2026-03-16",
-    "description": "DÉB.CONV.SANEAMENTO",
-    "details": "DOC.: AGUAS PARA",
-    "document": null,
-    "value": 68225,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "agua",
-    "raw_line": "16/03   DÉB.CONV.SANEAMENTO                                             682,25D",
-    "cost_center": null
-  },
-  {
     "id": "e79b78e7d73c0",
     "date": "2026-03-16",
     "description": "DB.TR.C.DIF.TIT.INT",
@@ -31184,19 +30625,6 @@
     "account_alias": "sicoob",
     "counter_account": "emp_consorcio",
     "raw_line": "e79b78e7d73c0,16/03/2026,DB.TR.C.DIF.TIT.INT,1148.00,C,FAV.: LUCIENE RAQUEL RODRIGUES | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 5938961,emp_consorcio,",
-    "cost_center": null
-  },
-  {
-    "id": "e79b78e7d73c0",
-    "date": "2026-03-16",
-    "description": "DB.TR.C.DIF.TIT.INT",
-    "details": "FAV.: LUCIENE RAQUEL RODRIGUES | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 5938961",
-    "document": null,
-    "value": 114800,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "16/03   DB.TR.C.DIF.TIT.INT                                                   D",
     "cost_center": null
   },
   {
@@ -31226,19 +30654,6 @@
     "cost_center": null
   },
   {
-    "id": "e725a2a89c12e",
-    "date": "2026-03-17",
-    "description": "DB CONV MULTAS TRAN",
-    "details": "DOC.: 5940749",
-    "document": null,
-    "value": 17609,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "17/03   DB CONV MULTAS TRAN                                             176,09D",
-    "cost_center": null
-  },
-  {
     "id": "4421aa4edca49",
     "date": "2026-03-23",
     "description": "Pagamento recebido",
@@ -31265,19 +30680,6 @@
     "cost_center": "2026_04"
   },
   {
-    "id": "d4d3d6aef5d3a",
-    "date": "2026-03-23",
-    "description": "DÉB.CONV.DEM.EMPRES",
-    "details": "DOC.: DBAUTO VIS",
-    "document": null,
-    "value": 56031,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "sicoob_cartao",
-    "raw_line": "23/03   DÉB.CONV.DEM.EMPRES                                             560,31D",
-    "cost_center": null
-  },
-  {
     "id": "1d172db04a32c",
     "date": "2026-03-24",
     "description": "DB.TR.C.DIF.TIT.INT",
@@ -31288,19 +30690,6 @@
     "account_alias": "sicoob",
     "counter_account": "compras",
     "raw_line": "1d172db04a32c,24/03/2026,DB.TR.C.DIF.TIT.INT,75.15,C,FAV.: CASA RENA S A | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 5972486,compras,",
-    "cost_center": null
-  },
-  {
-    "id": "1d172db04a32c",
-    "date": "2026-03-24",
-    "description": "DB.TR.C.DIF.TIT.INT",
-    "details": "FAV.: CASA RENA S A | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 5972486",
-    "document": null,
-    "value": 7515,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "compras",
-    "raw_line": "24/03   DB.TR.C.DIF.TIT.INT                                              75,15D",
     "cost_center": null
   },
   {
@@ -31317,19 +30706,6 @@
     "cost_center": null
   },
   {
-    "id": "4387bfe22b52c",
-    "date": "2026-03-24",
-    "description": "TRANSF.RECEB-PIX SI",
-    "details": "REM.: GERALDO MAGELA MARIANO | Transferência Pix | GERALDO MAGELA MARIANO | ***.832.066-** | DOC.: 5970046",
-    "document": null,
-    "value": 500000,
-    "nature": "DEBIT",
-    "account_alias": "sicoob",
-    "counter_account": "geraldo_transferencia",
-    "raw_line": "24/03   TRANSF.RECEB-PIX SI                                            5.000,00 C",
-    "cost_center": null
-  },
-  {
     "id": "e97de9d94554b",
     "date": "2026-03-24",
     "description": "DB.TR.C.DIF.TIT.INT",
@@ -31340,19 +30716,6 @@
     "account_alias": "sicoob",
     "counter_account": "casa",
     "raw_line": "e97de9d94554b,24/03/2026,DB.TR.C.DIF.TIT.INT,552.03,C,FAV.: COMERCIO MATERIAIS CONSTRUCAO PARA | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 5970707,casa,",
-    "cost_center": null
-  },
-  {
-    "id": "e97de9d94554b",
-    "date": "2026-03-24",
-    "description": "DB.TR.C.DIF.TIT.INT",
-    "details": "FAV.: COMERCIO MATERIAIS CONSTRUCAO PARA | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 5970707",
-    "document": null,
-    "value": 55203,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "casa",
-    "raw_line": "24/03   DB.TR.C.DIF.TIT.INT                                             552,03D",
     "cost_center": null
   },
   {
@@ -31369,19 +30732,6 @@
     "cost_center": null
   },
   {
-    "id": "ff36614b9ebbd",
-    "date": "2026-03-24",
-    "description": "TRANSF. PIX SICOOB",
-    "details": "FAV.: 39.573.361 JOSE AUGUSTO CESAR TAVA | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 5971233",
-    "document": null,
-    "value": 5000,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "24/03   TRANSF. PIX SICOOB                                               50,00D",
-    "cost_center": null
-  },
-  {
     "id": "10b92cc778a15",
     "date": "2026-03-25",
     "description": "TRANSF.RECEB-PIX SI",
@@ -31392,19 +30742,6 @@
     "account_alias": "sicoob",
     "counter_account": "geraldo_transferencia",
     "raw_line": "10b92cc778a15,25/03/2026,TRANSF.RECEB-PIX SI,5000.00,D,REM.: GERALDO MAGELA MARIANO | Transferência Pix | GERALDO MAGELA MARIANO | ***.832.066-** | DOC.: 5975839,geraldo_transferencia,",
-    "cost_center": null
-  },
-  {
-    "id": "10b92cc778a15",
-    "date": "2026-03-25",
-    "description": "TRANSF.RECEB-PIX SI",
-    "details": "REM.: GERALDO MAGELA MARIANO | Transferência Pix | GERALDO MAGELA MARIANO | ***.832.066-** | DOC.: 5975839",
-    "document": null,
-    "value": 500000,
-    "nature": "DEBIT",
-    "account_alias": "sicoob",
-    "counter_account": "geraldo_transferencia",
-    "raw_line": "25/03   TRANSF.RECEB-PIX SI                                            5.000,00 C",
     "cost_center": null
   },
   {
@@ -31421,19 +30758,6 @@
     "cost_center": null
   },
   {
-    "id": "1786040f16aa3",
-    "date": "2026-03-25",
-    "description": "DB.TR.C.DIF.TIT.INT",
-    "details": "FAV.: JOSE VILACA DOS SANTOS LTDA | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 5974699",
-    "document": null,
-    "value": 1894,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "25/03   DB.TR.C.DIF.TIT.INT                                              18,94D",
-    "cost_center": null
-  },
-  {
     "id": "41167c78d8b49",
     "date": "2026-03-25",
     "description": "SAQ S/ CARTÃO",
@@ -31444,19 +30768,6 @@
     "account_alias": "sicoob",
     "counter_account": "caixa_geral",
     "raw_line": "41167c78d8b49,25/03/2026,SAQ S/ CARTÃO,2000.00,C,SAQ.DIG. NOME: FILLIPE PEREIRA PALHARES | CPF: 14 | DOC.: 0003ATM,caixa_geral,",
-    "cost_center": null
-  },
-  {
-    "id": "41167c78d8b49",
-    "date": "2026-03-25",
-    "description": "SAQ S/ CARTÃO",
-    "details": "SAQ.DIG. NOME: FILLIPE PEREIRA PALHARES | CPF: 14 | DOC.: 0003ATM",
-    "document": null,
-    "value": 200000,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "caixa_geral",
-    "raw_line": "25/03   SAQ S/ CARTÃO                                                         D",
     "cost_center": null
   },
   {
@@ -31473,19 +30784,6 @@
     "cost_center": null
   },
   {
-    "id": "4a590bda365ef",
-    "date": "2026-03-25",
-    "description": "TRANSF. PIX SICOOB",
-    "details": "FAV.: SUPERMERCADO PARAENSE LTDA | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 5974569",
-    "document": null,
-    "value": 14532,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "25/03   TRANSF. PIX SICOOB                                              145,32D",
-    "cost_center": null
-  },
-  {
     "id": "4ab538b680eb7",
     "date": "2026-03-25",
     "description": "PIX EMIT.OUTRA IF",
@@ -31499,19 +30797,6 @@
     "cost_center": null
   },
   {
-    "id": "4ab538b680eb7",
-    "date": "2026-03-25",
-    "description": "PIX EMIT.OUTRA IF",
-    "details": "Pagamento Pix | 28.429.121 0001-72 | DOC.: Pix",
-    "document": "28.429.121 0001-72",
-    "value": 10500,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "25/03   PIX EMIT.OUTRA IF                                               105,00D",
-    "cost_center": null
-  },
-  {
     "id": "338b0cbe4839c",
     "date": "2026-03-27",
     "description": "PIX.EMIT.OUT IF-MSM",
@@ -31522,19 +30807,6 @@
     "account_alias": "sicoob",
     "counter_account": "desconhecido",
     "raw_line": "338b0cbe4839c,27/03/2026,PIX.EMIT.OUT IF-MSM,480.57,C,Pagamento Pix | ***.447.126-** | DOC.: Pix,desconhecido,",
-    "cost_center": null
-  },
-  {
-    "id": "338b0cbe4839c",
-    "date": "2026-03-27",
-    "description": "PIX.EMIT.OUT IF-MSM",
-    "details": "Pagamento Pix | ***.447.126-** | DOC.: Pix",
-    "document": null,
-    "value": 48057,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "27/03   PIX.EMIT.OUT IF-MSM                                             480,57D",
     "cost_center": null
   },
   {
@@ -31561,19 +30833,6 @@
     "account_alias": "sicoob",
     "counter_account": "nubank",
     "raw_line": "4fd8c2d1d5fe0,30/03/2026,PIX EMIT.OUTRA IF,500.00,C,Pagamento Pix | ***.414.176-** | DOC.: Pix,nubank,",
-    "cost_center": null
-  },
-  {
-    "id": "4fd8c2d1d5fe0",
-    "date": "2026-03-30",
-    "description": "PIX EMIT.OUTRA IF",
-    "details": "Pagamento Pix | ***.414.176-** | DOC.: Pix",
-    "document": null,
-    "value": 50000,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "nubank",
-    "raw_line": "30/03   PIX EMIT.OUTRA IF                                               500,00D",
     "cost_center": null
   },
   {
@@ -31837,19 +31096,6 @@
     "cost_center": null
   },
   {
-    "id": "a10e07ae62c1a",
-    "date": "2026-04-06",
-    "description": "DÉB.CNV.EN.ELET.GAS",
-    "details": "DOC.: CEMIG DIST",
-    "document": null,
-    "value": 13654,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "energia",
-    "raw_line": "06/04   DÉB.CNV.EN.ELET.GAS                                            136,54D",
-    "cost_center": null
-  },
-  {
     "id": "de69e3243b0a8",
     "date": "2026-04-06",
     "description": "PIX.EMIT.OUT IF-MSM",
@@ -31863,19 +31109,6 @@
     "cost_center": null
   },
   {
-    "id": "de69e3243b0a8",
-    "date": "2026-04-06",
-    "description": "PIX.EMIT.OUT IF-MSM",
-    "details": "Pagamento Pix | ***.447.126-** | DOC.: Pix",
-    "document": null,
-    "value": 3000,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "06/04   PIX.EMIT.OUT IF-MSM                                             30,00D",
-    "cost_center": null
-  },
-  {
     "id": "f2982c3cfc06a",
     "date": "2026-04-06",
     "description": "DÉB.SAQUE INTERCRED",
@@ -31886,19 +31119,6 @@
     "account_alias": "sicoob",
     "counter_account": "caixa_geral",
     "raw_line": "f2982c3cfc06a,06/04/2026,DÉB.SAQUE INTERCRED,2000.00,C,DOC.: 4343,caixa_geral",
-    "cost_center": null
-  },
-  {
-    "id": "f2982c3cfc06a",
-    "date": "2026-04-06",
-    "description": "DÉB.SAQUE INTERCRED",
-    "details": "DOC.: 4343",
-    "document": null,
-    "value": 200000,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "caixa_geral",
-    "raw_line": "06/04   DÉB.SAQUE INTERCRED                                            2.000,00 D",
     "cost_center": null
   },
   {
@@ -31938,19 +31158,6 @@
     "account_alias": "sicoob",
     "counter_account": "denilson_pessoal",
     "raw_line": "59c9e09dd44d7,08/04/2026,PIX EMIT.OUTRA IF,300.00,C,Pagamento Pix | ***.180.408-** | Tio danilo  aeroporto denilson | DOC.: Pix,denilson_pessoal",
-    "cost_center": null
-  },
-  {
-    "id": "59c9e09dd44d7",
-    "date": "2026-04-08",
-    "description": "PIX EMIT.OUTRA IF",
-    "details": "Pagamento Pix | ***.180.408-** | retorno aeroporto denilson | DOC.: Pix",
-    "document": null,
-    "value": 30000,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "08/04   PIX EMIT.OUTRA IF                                              300,00D",
     "cost_center": null
   },
   {
@@ -32016,19 +31223,6 @@
     "account_alias": "sicoob",
     "counter_account": "unimed",
     "raw_line": "2ca3c331e83f1,09/04/2026,PIX EMIT.OUTRA IF,1279.70,C,Pagamento Pix | ***.483.396-** | DOC.: Pix,unimed",
-    "cost_center": null
-  },
-  {
-    "id": "2ca3c331e83f1",
-    "date": "2026-04-09",
-    "description": "PIX EMIT.OUTRA IF",
-    "details": "Pagamento Pix | ***.483.396-** | DOC.: Pix",
-    "document": null,
-    "value": 127970,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "unimed",
-    "raw_line": "09/04   PIX EMIT.OUTRA IF                                              1.279,70 D",
     "cost_center": null
   },
   {
@@ -32110,19 +31304,6 @@
     "cost_center": null
   },
   {
-    "id": "a3b4fe1732681",
-    "date": "2026-04-13",
-    "description": "Pagamento recebido",
-    "details": "",
-    "document": null,
-    "value": 53600,
-    "nature": "DEBIT",
-    "account_alias": "nubank_cartao",
-    "counter_account": "desconhecido",
-    "raw_line": "a3b4fe1732681,13/04/2026,Pagamento recebido,536.00,D,,desconhecido",
-    "cost_center": null
-  },
-  {
     "id": "1321232605",
     "date": "2026-04-15",
     "description": "Paguei consorcio zinho",
@@ -32162,19 +31343,6 @@
     "cost_center": null
   },
   {
-    "id": "f1adbc7e25bd9",
-    "date": "2026-04-15",
-    "description": "DÉB.CONV.SANEAMENTO",
-    "details": "DOC.: AGUAS PARA",
-    "document": null,
-    "value": 60206,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "agua",
-    "raw_line": "15/04   DÉB.CONV.SANEAMENTO                                            602,06D",
-    "cost_center": null
-  },
-  {
     "id": "d9a4c7f12be583b",
     "date": "2026-04-17",
     "description": "NETFLIX ENTRETENIMEN",
@@ -32211,19 +31379,6 @@
     "account_alias": "sicoob",
     "counter_account": "sicoob_cartao",
     "raw_line": "dd8086f3add55,22/04/2026,DÉB.CONV.DEM.EMPRES,560.31,C,DOC.: DBAUTO VIS,sicoob_cartao",
-    "cost_center": null
-  },
-  {
-    "id": "dd8086f3add55",
-    "date": "2026-04-22",
-    "description": "DÉB.CONV.DEM.EMPRES",
-    "details": "DOC.: DBAUTO VIS",
-    "document": null,
-    "value": 56031,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "sicoob_cartao",
-    "raw_line": "22/04   DÉB.CONV.DEM.EMPRES                                            560,31D",
     "cost_center": null
   },
   {
@@ -32513,32 +31668,6 @@
     "cost_center": null
   },
   {
-    "id": "b4a46ec45da1b",
-    "date": "2026-05-06",
-    "description": "DÉB.CNV.EN.ELET.GAS",
-    "details": "DOC.: CEMIG DIST",
-    "document": null,
-    "value": 13182,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "energia",
-    "raw_line": "b4a46ec45da1b,06/05/2026,DÉB.CNV.EN.ELET.GAS,131.82,C,DOC.: CEMIG DIST,energia",
-    "cost_center": null
-  },
-  {
-    "id": "b4a46ec45da1b",
-    "date": "2026-05-06",
-    "description": "DÉB.CNV.EN.ELET.GAS",
-    "details": "DOC.: CEMIG DIST",
-    "document": null,
-    "value": 13182,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "energia",
-    "raw_line": "06/05   DÉB.CNV.EN.ELET.GAS                                            131,82D",
-    "cost_center": null
-  },
-  {
     "id": "f6863cab7a35e",
     "date": "2026-05-06",
     "description": "Pagamento de boleto efetuado RAWNET INFORMATICA LTDA 99,90",
@@ -32617,32 +31746,6 @@
     "cost_center": null
   },
   {
-    "id": "e4cf44863e53b",
-    "date": "2026-05-11",
-    "description": "TRANSF. PIX SICOOB",
-    "details": "FAV.: SUPERMERCADO PARAENSE LTDA | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 6170620",
-    "document": null,
-    "value": 27256,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "e4cf44863e53b,11/05/2026,TRANSF. PIX SICOOB,272.56,C,FAV.: SUPERMERCADO PARAENSE LTDA | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 6170620,desconhecido",
-    "cost_center": null
-  },
-  {
-    "id": "e4cf44863e53b",
-    "date": "2026-05-11",
-    "description": "TRANSF. PIX SICOOB",
-    "details": "FAV.: SUPERMERCADO PARAENSE LTDA | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 6170620",
-    "document": null,
-    "value": 27256,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "11/05   TRANSF. PIX SICOOB                                             272,56D",
-    "cost_center": null
-  },
-  {
     "id": "abc133ab8f5d9",
     "date": "2026-05-13",
     "description": "TRANSF. PIX SICOOB",
@@ -32656,32 +31759,6 @@
     "cost_center": null
   },
   {
-    "id": "abc133ab8f5d9",
-    "date": "2026-05-13",
-    "description": "TRANSF. PIX SICOOB",
-    "details": "FAV.: 55.841.536 AGNALDO VITO TEIXEIRA | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 6191775",
-    "document": null,
-    "value": 9100,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "abc133ab8f5d9,13/05/2026,TRANSF. PIX SICOOB,91.00,C,FAV.: 55.841.536 AGNALDO VITO TEIXEIRA | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 6191775,desconhecido",
-    "cost_center": null
-  },
-  {
-    "id": "abc133ab8f5d9",
-    "date": "2026-05-13",
-    "description": "TRANSF. PIX SICOOB",
-    "details": "FAV.: 55.841.536 AGNALDO VITO TEIXEIRA | Transferência Pix | FILLIPE PEREIRA PALHARES | ***.447.126-** | DOC.: 6191775",
-    "document": null,
-    "value": 9100,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "13/05   TRANSF. PIX SICOOB                                              91,00D",
-    "cost_center": null
-  },
-  {
     "id": "052df3523a8a4",
     "date": "2026-05-14",
     "description": "PIX EMIT.OUTRA IF",
@@ -32692,58 +31769,6 @@
     "account_alias": "sicoob",
     "counter_account": "emp_consorcio",
     "raw_line": "052df3523a8a4,14/05/2026,PIX EMIT.OUTRA IF,774.00,C,Pagamento Pix | ***.611.908-** | zinho 15 parte | DOC.: Pix,emp_consorcio",
-    "cost_center": null
-  },
-  {
-    "id": "052df3523a8a4",
-    "date": "2026-05-14",
-    "description": "PIX EMIT.OUTRA IF",
-    "details": "Pagamento Pix | ***.611.908-** | zinho 15 parte | DOC.: Pix",
-    "document": null,
-    "value": 77400,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "052df3523a8a4,14/05/2026,PIX EMIT.OUTRA IF,774.00,C,Pagamento Pix | ***.611.908-** | zinho 15 parte | DOC.: Pix,desconhecido",
-    "cost_center": null
-  },
-  {
-    "id": "052df3523a8a4",
-    "date": "2026-05-14",
-    "description": "PIX EMIT.OUTRA IF",
-    "details": "Pagamento Pix | ***.611.908-** | zinho 15 parte | DOC.: Pix",
-    "document": null,
-    "value": 77400,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "14/05   PIX EMIT.OUTRA IF                                              774,00D",
-    "cost_center": null
-  },
-  {
-    "id": "0f3bc638b6276",
-    "date": "2026-05-15",
-    "description": "DÉB.CONV.SANEAMENTO",
-    "details": "DOC.: AGUAS PARA",
-    "document": null,
-    "value": 44170,
-    "nature": "CREDIT",
-    "account_alias": "sicoob",
-    "counter_account": "agua",
-    "raw_line": "15/05   DÉB.CONV.SANEAMENTO                                            441,70D",
-    "cost_center": null
-  },
-  {
-    "id": "412760818525e",
-    "date": "2026-05-15",
-    "description": "EST.DÉB.CONV.SANEAM",
-    "details": "DOC.: AGUAS PARA",
-    "document": null,
-    "value": 44170,
-    "nature": "DEBIT",
-    "account_alias": "sicoob",
-    "counter_account": "desconhecido",
-    "raw_line": "15/05   EST.DÉB.CONV.SANEAM                                            441,70C",
     "cost_center": null
   },
   {

@@ -43,10 +43,21 @@ Dir.glob(File.join(imp_dir, '**', '*.imp'), File::FNM_CASEFOLD).sort.each do |fi
 end
 
 # Depois processa os arquivos originais de data/raw/ (incluindo subpastas de ano)
+# Índice de stems já cobertos por .imp para evitar importar o raw quando o .imp existe
+imp_stems = Dir.glob(File.join(imp_dir, '**', '*.imp'), File::FNM_CASEFOLD)
+                .map { |f| File.basename(f, '.imp').downcase }
+                .to_set
+
 patterns.each do |pattern|
   Dir.glob(File.join(raw_dir, '**', pattern), File::FNM_CASEFOLD).sort.each do |file_path|
     next if processed_files.include?(file_path)
     next unless ['.csv', '.txt', '.pdf'].include?(File.extname(file_path).downcase)
+
+    stem = File.basename(file_path, File.extname(file_path)).downcase
+    if imp_stems.include?(stem)
+      puts "Ignorando #{File.basename(file_path)} — .imp correspondente já existe"
+      next
+    end
     
     puts "Processando arquivo: #{File.basename(file_path)}"
     extractor = TransactionExtractorService.new(file_path)
